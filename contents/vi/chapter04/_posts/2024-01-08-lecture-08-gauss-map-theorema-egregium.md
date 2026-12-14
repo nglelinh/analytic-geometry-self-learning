@@ -37,7 +37,7 @@ Vào năm 1827, sau nhiều năm vất vả đi đo đạc trắc địa khắp 
 
 Bài giảng này trình bày một trong những kết quả trung tâm của hình học vi phân: *Theorema Egregium* (Định lý Đáng chú ý / Định lý Xuất sắc) do Carl Friedrich Gauss công bố năm 1827. Định lý này thay đổi căn bản cách nhìn về hình học bề mặt.
 
-Nội dung phần chính của định lý khẳng định rằng độ cong Gauss $$K$$ — mặc dù ban đầu được định nghĩa thông qua cách bề mặt nhúng trong không gian 3 chiều — thực chất là một *bất biến nội tại*. Nghĩa là $$K$$ hoàn toàn có thể tính được chỉ từ dạng cơ bản thứ nhất (các phép đo độ dài và góc ngay trên bề mặt) mà không cần biết bề mặt nằm trong không gian bao quanh như thế nào.
+Nội dung chính của định lý khẳng định rằng độ cong Gauss $$K$$ — mặc dù ban đầu được định nghĩa thông qua cách bề mặt nhúng trong không gian 3 chiều — thực chất là một *bất biến nội tại*. Nghĩa là $$K$$ hoàn toàn có thể tính được chỉ từ dạng cơ bản thứ nhất (các phép đo độ dài và góc ngay trên bề mặt) mà không cần biết bề mặt nằm trong không gian bao quanh như thế nào.
 
 > [!NOTE]
 > **Cách nhìn của con kiến trên bề mặt quả bóng:**

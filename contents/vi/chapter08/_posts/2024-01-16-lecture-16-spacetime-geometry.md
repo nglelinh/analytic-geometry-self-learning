@@ -230,4 +230,4 @@ Từ những đường cong trong mặt phẳng đến cấu trúc hình học c
 ---
 
 **Lời kết:**
-Phần lý thuyết phần chính của khóa học Hình học Vi phân khép lại tại đây, mở ra nền tảng cho các chủ đề chuyên sâu hơn trong toán học và vật lý lý thuyết. Chương tiếp theo sẽ giới thiệu các bài toán và ứng dụng trực quan của hình học vi phân trong đời sống và khoa học.
+Phần lý thuyết chính của khóa học Hình học Vi phân khép lại tại đây, mở ra nền tảng cho các chủ đề chuyên sâu hơn trong toán học và vật lý lý thuyết. Chương tiếp theo sẽ giới thiệu các bài toán và ứng dụng trực quan của hình học vi phân trong đời sống và khoa học.

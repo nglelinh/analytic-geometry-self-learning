@@ -153,7 +153,7 @@ Hình học vi phân phát triển trực tiếp từ phép tính vi tích phân
 - **Monge** (người làm cơ sở cho hình học họa hình) gắn kết lý thuyết hình học với các bài toán kỹ thuật.
 - **Gauss** trong chuyên khảo *Disquisitiones Generales Circa Superficies Curvas* (1827) đã thiết lập khái niệm **độ cong nội tại**, đặt nền tảng cho hình học vi phân hiện đại.
 
-Đóng góp phần chính của Gauss là chỉ ra rằng ta không cần nhúng một bề mặt vào không gian bao ngoài mới nghiên cứu được hình học của nó, mà có thể xác định độ cong hoàn toàn từ các phép đo ngay trên bề mặt. Tư tưởng này sau đó được Riemann mở rộng lên nhiều chiều và trở thành nền tảng toán học cho Thuyết Tương đối rộng của Einstein.
+Đóng góp chính của Gauss là chỉ ra rằng ta không cần nhúng một bề mặt vào không gian bao ngoài mới nghiên cứu được hình học của nó, mà có thể xác định độ cong hoàn toàn từ các phép đo ngay trên bề mặt. Tư tưởng này sau đó được Riemann mở rộng lên nhiều chiều và trở thành nền tảng toán học cho Thuyết Tương đối rộng của Einstein.
 
 ## 6. Một số ứng dụng thực tế
 

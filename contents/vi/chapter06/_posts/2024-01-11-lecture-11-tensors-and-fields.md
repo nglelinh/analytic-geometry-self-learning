@@ -17,7 +17,7 @@ Tại sao Albert Einstein phải nhờ người bạn thân Marcel Grossmann d�
 
 ## Kiến thức cần nhớ: Lý thuyết Tensor trên Đa tạp nghiên cứu gì?
 
-### 1. Bất biến tọa độ — triết lý phần chính của hình học hiện đại
+### 1. Bất biến tọa độ — triết lý chính của hình học hiện đại
 Một mảng số bất kỳ $$A_{ij}$$ **chưa chắc** là tensor! Khi bạn đổi từ hệ tọa độ $$(x^i)$$ sang $$(y^p)$$, các con số biểu diễn sẽ thay đổi — nhưng chúng phải thay đổi ăn khớp tuyệt đối với ma trận Jacobi $$\frac{\partial y^p}{\partial x^i}$$ và nghịch đảo $$\frac{\partial x^j}{\partial y^q}$$ sao cho đối tượng hình học bên dưới đứng yên tuyệt đối.
 
 ### 2. Hai nửa đối xứng: Vector (Phản biến) và Covector (Hiệp biến)
@@ -50,7 +50,7 @@ Có thể hình dung một tensor như một hộp đen có sẵn các khe đầ
 > - Khi đổi hệ tọa độ (chẳng hạn xoay trục), các con số trong mảng thay đổi theo một công thức xác định sao cho bản chất hình học hay vật lý của đối tượng không đổi.
 > - Câu nói quen thuộc trong vật lý — "tensor là đối tượng biến đổi như một tensor" — hàm ý chính sự tuân thủ quy tắc biến đổi này.
 
-Đặc trưng phần chính của tensor là tính *đa tuyến tính* (multilinearity): nó tuyến tính theo từng khe đầu vào riêng biệt. Khi nhân vector ở một khe với hằng số $$2$$ (giữ nguyên các khe khác), kết quả đầu ra tăng gấp đôi; nếu nhân đồng thời vector ở $$k$$ khe khác nhau với $$2$$, kết quả sẽ nhân với $$2^k$$.
+Đặc trưng chính của tensor là tính *đa tuyến tính* (multilinearity): nó tuyến tính theo từng khe đầu vào riêng biệt. Khi nhân vector ở một khe với hằng số $$2$$ (giữ nguyên các khe khác), kết quả đầu ra tăng gấp đôi; nếu nhân đồng thời vector ở $$k$$ khe khác nhau với $$2$$, kết quả sẽ nhân với $$2^k$$.
 
 ### 2.2. Vector và Covector: Mũi tên và Chồng mặt phẳng song song
 

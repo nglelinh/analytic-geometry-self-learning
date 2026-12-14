@@ -123,7 +123,7 @@ Nếu tồn tại một bản đồ phẳng bảo toàn mọi khoảng cách t�
 
 Phát hiện của Gauss gắn liền với công việc thực địa. Vào những năm 1820, ông đảm nhận nhiệm vụ khảo sát trắc địa cho Vương quốc Hanover, trực tiếp đo đạc các lưới tam giác nối giữa những đỉnh núi (như Brocken, Hohenhagen và Inselberg).
 
-Khi đo góc của các tam giác lớn trên bề mặt Trái Đất, tổng ba góc của tam giác cầu lớn hơn 180 độ — độ lệch này không phải sai số thiết bị mà xuất phát từ chính độ cong của Trái Đất. Từ đó, Gauss nhận ra rằng độ cong không nhất thiết phải quan sát từ bên ngoài không gian ba chiều (như nhìn quả địa cầu từ xa), mà có thể xác định hoàn toàn từ **bên trong** bề mặt thông qua các phép đo độ dài và góc. Đó chính là nội dung phần chính của *Theorema Egregium*: độ cong Gauss là một đại lượng nội tại.
+Khi đo góc của các tam giác lớn trên bề mặt Trái Đất, tổng ba góc của tam giác cầu lớn hơn 180 độ — độ lệch này không phải sai số thiết bị mà xuất phát từ chính độ cong của Trái Đất. Từ đó, Gauss nhận ra rằng độ cong không nhất thiết phải quan sát từ bên ngoài không gian ba chiều (như nhìn quả địa cầu từ xa), mà có thể xác định hoàn toàn từ **bên trong** bề mặt thông qua các phép đo độ dài và góc. Đó chính là nội dung chính của *Theorema Egregium*: độ cong Gauss là một đại lượng nội tại.
 
 ## 6. Kết luận
 

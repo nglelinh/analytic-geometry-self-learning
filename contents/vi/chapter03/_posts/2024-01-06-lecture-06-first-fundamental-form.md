@@ -11,7 +11,7 @@ owner: "Hình học Vi phân"
 
 Mở bất kỳ bản đồ thế giới Mercator nào, bạn sẽ thấy đảo Greenland trông đồ sộ chẳng kém gì cả lục địa châu Phi — dù ngoài thực tế châu Phi rộng gấp **14 lần** Greenland! Chuyện đó xảy ra vì phép chiếu từ mặt cầu lên trang giấy phẳng làm **tỷ lệ co giãn thay đổi theo từng vị trí**: $$1\,\text{cm}$$ trên bản đồ ở xích đạo dài hơn gấp nhiều lần $$1\,\text{cm}$$ trên bản đồ ở gần cực Bắc.
 
-Câu hỏi phần chính của người vẽ bản đồ — và của con kiến sống trên bề mặt cong — là: **khi ta nhích một bước nhỏ $$(du, dv)$$ trên bản đồ phẳng, quãng đường thực tế $$ds$$ ngoài bề mặt dài bao nhiêu?** Công cụ toán học trả lời trọn vẹn câu hỏi đó, đồng thời đo luôn cả **góc** và **diện tích**, chính là **Dạng Cơ bản Thứ nhất (First Fundamental Form)** — hay trong ngôn ngữ hiện đại là **tensor metric $$g_{ij}$$**.
+Câu hỏi chính của người vẽ bản đồ — và của con kiến sống trên bề mặt cong — là: **khi ta nhích một bước nhỏ $$(du, dv)$$ trên bản đồ phẳng, quãng đường thực tế $$ds$$ ngoài bề mặt dài bao nhiêu?** Công cụ toán học trả lời trọn vẹn câu hỏi đó, đồng thời đo luôn cả **góc** và **diện tích**, chính là **Dạng Cơ bản Thứ nhất (First Fundamental Form)** — hay trong ngôn ngữ hiện đại là **tensor metric $$g_{ij}$$**.
 
 **Mạch bài học:** Kiến thức cần nhớ (tensor metric $$g_{ij}$$, định lý Pythagoras trên mặt cong, hình học nội tại & đẳng cự) → Dạng cơ bản thứ nhất $$I = E\,du^2 + 2F\,du\,dv + G\,dv^2$$ → Ví dụ tọa độ cực → Giải thích: tự tay tính $$E, F, G$$ và tích phân diện tích $$4\pi R^2$$ cho mặt cầu bán kính $$R$$ → Diện tích, góc, hình học nội tại và Bài tập.
 
