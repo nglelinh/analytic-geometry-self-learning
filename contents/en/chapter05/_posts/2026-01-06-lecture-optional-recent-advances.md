@@ -12,7 +12,7 @@ When you first meet differential forms—$$dx \wedge dy = -dy \wedge dx$$ and St
 
 ## Key ideas: Differential Forms, Clifford Algebra, and $$O(n)$$-Equivariance
 
-Three mathematical pillars connect Chapter 05's calculus on manifolds to 2023–2026 geometric deep learning:
+Three mathematical main parts connect Chapter 05's calculus on manifolds to 2023–2026 geometric deep learning:
 
 1. **Exterior Algebra & Differential Forms:** A $$k$$-form eats $$k$$ tangent vectors and outputs an oriented $$k$$-dimensional measurement (length for 1-forms, flux/area for 2-forms, volume for 3-forms). Its skew-symmetric wedge product $$\alpha \wedge \beta = (-1)^{\deg\alpha \deg\beta}\beta \wedge \alpha$$ automatically tracks orientation under rotations and reflections.
 2. **Clifford (Geometric) Algebra $$\mathrm{Cl}(\mathbb{R}^n)$$:** Adding a metric $$\langle \cdot, \cdot \rangle$$ to the exterior algebra merges the dot product and wedge product into one unified **geometric product**: $$uv = \langle u, v\rangle + u \wedge v$$. A single **multivector** bundles grade-0 scalars, grade-1 vectors, grade-2 bivectors (2-forms), and higher grades inside one closed algebra.

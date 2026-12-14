@@ -22,7 +22,7 @@ Trong Hình học Vi phân, đối tượng nghiên cứu là hình dạng của
 
 ## Kiến thức cần nhớ: Phương trình Vi phân đóng vai trò gì trong Hình học Vi phân?
 
-Với sinh viên đại học đã từng giải ODE bằng tách biến hay phương trình đặc trưng, hình học vi phân nhìn ODE theo **ba trụ cột hình học**:
+Với sinh viên đại học đã từng giải ODE bằng tách biến hay phương trình đặc trưng, hình học vi phân nhìn ODE theo **ba phần chính hình học**:
 
 ### 1. Trường Vector ($$X$$) và Đường cong Tích phân
 Một **trường vector** gắn cho mỗi điểm $$p \in M$$ một mũi tên vận tốc $$X_p \in T_pM$$. Giải phương trình $$\dot{x}(t) = X(x(t))$$ có nghĩa hình học cực kỳ trong sáng: tìm đường cong mà tại mọi điểm, vector tiếp tuyến của nó **khớp khít** với mũi tên của trường gió $$X$$.
@@ -132,7 +132,7 @@ Phương trình Vi phân cung cấp ba điểm tựa quan trọng cho Hình họ
 2.  **Công cụ tính toán:** Cho phép tìm quỹ đạo và nghiệm cụ thể bằng cách giải phương trình.
 3.  **Cách nhìn động:** Diễn giải các cấu trúc hình học thông qua quá trình biến đổi liên tục (dòng chảy).
 
-Đến đây ta đã hoàn thành Chương 0 với bốn trụ cột nền tảng:
+Đến đây ta đã hoàn thành Chương 0 với bốn phần chính nền tảng:
 - **Đại số Tuyến tính:** Khảo sát cấu trúc của không gian phẳng.
 - **Giải tích Đa biến:** Xấp xỉ cục bộ cái cong bằng cái phẳng.
 - **Tô-pô:** Nắm bắt hình dạng tổng thể và định nghĩa đa tạp.

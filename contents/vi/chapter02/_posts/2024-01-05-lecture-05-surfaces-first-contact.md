@@ -19,7 +19,7 @@ owner: "Hình học Vi phân"
 
 ## Kiến thức cần nhớ: Bề mặt Chính quy, Mặt phẳng Tiếp tuyến và Pháp tuyến là gì?
 
-Trước khi viết công thức tham số hóa, hãy đặt lý thuyết bề mặt lên ba trụ cột mà sinh viên đại học sẽ dùng xuyên suốt Chương 2, 3 và 4:
+Trước khi viết công thức tham số hóa, hãy đặt lý thuyết bề mặt lên ba phần chính mà sinh viên đại học sẽ dùng xuyên suốt Chương 2, 3 và 4:
 
 ### 1. Bề mặt Chính quy (Regular Surface) — Đa tạp 2 chiều trong $$\mathbb{R}^3$$
 Một bề mặt trong $$\mathbb{R}^3$$ được gọi là **chính quy** nếu quanh mỗi điểm đều có thể phủ bằng một mảnh tham số hóa trơn $$\mathbf{r}(u, v)$$ không bị gấp nếp, tự cắt hay bóp dẹt (tức hai vector tiếp tuyến $$\mathbf{r}_u, \mathbf{r}_v$$ luôn độc lập tuyến tính: $$\mathbf{r}_u \times \mathbf{r}_v \neq \mathbf{0}$$).
@@ -28,7 +28,7 @@ Một bề mặt trong $$\mathbb{R}^3$$ được gọi là **chính quy** nếu 
 Làm việc trực tiếp trên vỏ quả cam cong là bài toán phi tuyến. **Mặt phẳng tiếp tuyến $$T_P S$$** tại điểm $$P$$ là không gian vector 2 chiều sinh bởi $$\{\mathbf{r}_u, \mathbf{r}_v\}$$ — nơi toàn bộ Đại số Tuyến tính ở Bài 0.1 hoạt động trở lại. Mọi khái niệm sau này (metric, toán tử hình dáng, độ cong Gauss) đều được định nghĩa trên $$T_P S$$!
 
 ### 3. Vector Pháp tuyến Đơn vị ($$\mathbf{n}$$) và Tính định hướng
-Vector $$\mathbf{n} = \frac{\mathbf{r}_u \times \mathbf{r}_v}{\|\mathbf{r}_u \times \mathbf{r}_v\|}$$ vuông góc với mặt phẳng tiếp tuyến. Cách $$\mathbf{n}$$ nghiêng đi khi ta di chuyển trên bề mặt chính là thước đo độ cong ngoại tại (Bài 7) và là chìa khóa tính ánh sáng phản xạ trong mọi engine đồ họa 3D.
+Vector $$\mathbf{n} = \frac{\mathbf{r}_u \times \mathbf{r}_v}{\|\mathbf{r}_u \times \mathbf{r}_v\|}$$ vuông góc với mặt phẳng tiếp tuyến. Cách $$\mathbf{n}$$ nghiêng đi khi ta di chuyển trên bề mặt chính là thước đo độ cong ngoại tại (Bài 7) và là điều quan trọng tính ánh sáng phản xạ trong mọi engine đồ họa 3D.
 
 ---
 
@@ -84,7 +84,7 @@ $$ \mathbf{N} = \mathbf{r}_u \times \mathbf{r}_v \neq \mathbf{0} $$
 ## 4. Mặt phẳng Tiếp tuyến và Vector Pháp tuyến
 
 Tại mỗi điểm $$P$$ trên bề mặt chính quy, hai vector độc lập tuyến tính $$\mathbf{r}_u$$ và $$\mathbf{r}_v$$ sinh ra một mặt phẳng gọi là **mặt phẳng tiếp tuyến (tangent plane)**, ký hiệu $$T_P S$$:
-- Theo góc nhìn nội tại, mặt phẳng tiếp tuyến là không gian phẳng cục bộ ngay dưới chân con kiến.
+- Theo cách nhìn nội tại, mặt phẳng tiếp tuyến là không gian phẳng cục bộ ngay dưới chân con kiến.
 - Theo giải tích, đây là **xấp xỉ tuyến tính tốt nhất** của bề mặt tại điểm $$P$$.
 
 > [!TIP]
@@ -96,7 +96,7 @@ Tại mỗi điểm $$P$$ trên bề mặt chính quy, hai vector độc lập t
 **Vector pháp tuyến (Normal Vector — $$\mathbf{n}$$):**
 Vector $$\mathbf{N} = \mathbf{r}_u \times \mathbf{r}_v$$ vuông góc với mặt phẳng tiếp tuyến $$T_P S$$. Sau khi chuẩn hóa, ta thu được **vector pháp tuyến đơn vị**:
 $$ \mathbf{n} = \frac{\mathbf{N}}{\|\mathbf{N}\|} $$
-Vector $$\mathbf{n}$$ giữ vai trò then chốt trong việc định hướng bề mặt, định nghĩa độ cong và tính toán ánh sáng trong đồ họa máy tính.
+Vector $$\mathbf{n}$$ giữ vai trò quan trọng trong việc định hướng bề mặt, định nghĩa độ cong và tính toán ánh sáng trong đồ họa máy tính.
 
 ---
 

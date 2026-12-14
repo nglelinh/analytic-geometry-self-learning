@@ -55,7 +55,7 @@ Look at that bottom row: moving from $$r = 0.90$$ to $$r = 0.99$$ barely nudges 
 
 ### Explanation: Three Words That Unlock 2022–2026 Applied Geometry
 
-1. **Intrinsic:** ask what survives bending without stretching (Gaussian curvature $$K$$, geodesic distance); vision and shape-matching models that learn intrinsic quantities generalize seamlessly across body poses.
+1. **Intrinsic:** ask what survives bending without stretching (Gaussian curvature $$K$$, geodesic distance); vision and shape-matching models that learn intrinsic quantities generalize smoothly across body poses.
 2. **Geodesic:** on curved spaces—spheres, $$SE(3)$$, hyperbolic discs, or Kerr spacetime—straight lines generalize to shortest/stationary curves; Riemannian optimizers and black-hole ray tracers both follow geodesics (or retractions).
 3. **Equivariant:** whenever a domain carries a symmetry group ($$O(3), SE(3)$$), encoding that symmetry directly into Clifford layers or spherical-harmonic transformers lets models obey conservation laws out of the box.
 4. **Match curvature sign to your data's geometry:** use $$K = 0$$ (Euclidean) for flat grids, $$K > 0$$ (spheres/$$SO(3)$$) for directions and rotations, and $$K < 0$$ (hyperbolic space) for trees and hierarchies.

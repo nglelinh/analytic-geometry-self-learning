@@ -18,7 +18,7 @@ Nếu bạn lập trình cho một chiếc xe tự lái hay cánh tay robot đi 
 
 ## Kiến thức cần nhớ: Hình học Đường cong bước vào Robotics và Thị giác 3D như thế nào?
 
-Để người tốt nghiệp đại học kết nối ngay công thức Frenet–Serret với bài báo kỹ thuật hiện đại, hãy nắm ba trụ cột sau:
+Để người tốt nghiệp đại học kết nối ngay công thức Frenet–Serret với bài báo kỹ thuật hiện đại, hãy nắm ba phần chính sau:
 
 ### 1. Quy hoạch chuyển động có ràng buộc độ cong (Kinodynamic Planning)
 Một chiếc ô tô có góc đánh lái tối đa tương ứng với bán kính quay nhỏ nhất $$R_{\min}$$ không thể chạy theo bất kỳ đường cong nào có $$\kappa(s) > 1/R_{\min}$$. Vì gia tốc hướng tâm bằng $$a_n = v^2 \kappa$$, kiểm soát độ cong $$\kappa$$ và đạo hàm $$\kappa'(s)$$ (độ giật — *jerk*) là bài toán quan trọng để xe không trượt bánh và cánh tay robot không rung lắc.
@@ -35,7 +35,7 @@ Mạch máu, khí quản hay ruột non trên ảnh chụp CT 3D được trích
 
 Hãy nhớ lại ví dụ tàu lượn siêu tốc trong bóng tối ở bài về hệ Frenet: dù không nhìn thấy đường ray, cơ thể vẫn cảm nhận được độ cong và độ xoắn qua gia tốc tác động. Bộ điều khiển của một robot công nghiệp hoạt động theo cơ chế tương tự: nó xử lý sai số vị trí, vận tốc khớp và các ràng buộc động học. Nếu chỉ tối ưu khoảng cách Euclid tới đích, cánh tay robot có thể tạo ra cung chuyển động quá gấp — khiến độ cong quỹ đạo vượt quá giới hạn cơ học — hoặc làm cổ tay xoay vặn đột ngột.
 
-Theo góc nhìn hình học, một quỹ đạo khả thi không chỉ cần ngắn mà còn phải giữ $$\kappa$$ và tốc độ biến thiên của $$\kappa$$ trong giới hạn cho phép của phần cứng. Geometric Fabrics mở rộng cơ học Lagrange bằng cách thay metric Riemann bằng cấu trúc Finsler (metric có thể phụ thuộc vào vận tốc), sau đó bổ sung các số hạng "uốn" (bending terms) để định hình hành vi chuyển động mà vẫn bảo toàn tính ổn định. Dù chưa cần đi sâu vào hình học Finsler, điểm cốt lõi ở đây rất rõ: các khái niệm vừa học — đường cong, hệ khung chuyển động và độ cong — được sử dụng trực tiếp để thiết kế luật điều khiển.
+Theo cách nhìn hình học, một quỹ đạo khả thi không chỉ cần ngắn mà còn phải giữ $$\kappa$$ và tốc độ biến thiên của $$\kappa$$ trong giới hạn cho phép của phần cứng. Geometric Fabrics mở rộng cơ học Lagrange bằng cách thay metric Riemann bằng cấu trúc Finsler (metric có thể phụ thuộc vào vận tốc), sau đó bổ sung các số hạng "uốn" (bending terms) để định hình hành vi chuyển động mà vẫn bảo toàn tính ổn định. Dù chưa cần đi sâu vào hình học Finsler, điểm chính ở đây rất rõ: các khái niệm vừa học — đường cong, hệ khung chuyển động và độ cong — được sử dụng trực tiếp để thiết kế luật điều khiển.
 
 Trong thị giác máy tính và xử lý ảnh y khoa, đường tâm (centerline) của mạch máu hoặc khí quản cũng thường được mô hình hóa bằng hệ Frenet: $$\mathbf{T}$$ chạy dọc theo lòng ống, còn $$\mathbf{N}$$ hướng về phía thành ống cong nhất. Dù ước lượng $$\kappa$$ bằng phương pháp rời rạc cổ điển hay bằng mạng nơ-ron, cơ sở lý thuyết vẫn là định lý cơ bản của đường cong không gian: cặp hàm $$\kappa(s), \tau(s)$$ xác định hình dáng đường cong sai khác một phép dời hình.
 

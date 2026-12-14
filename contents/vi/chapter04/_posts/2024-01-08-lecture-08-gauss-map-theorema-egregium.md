@@ -37,10 +37,10 @@ Vào năm 1827, sau nhiều năm vất vả đi đo đạc trắc địa khắp 
 
 Bài giảng này trình bày một trong những kết quả trung tâm của hình học vi phân: *Theorema Egregium* (Định lý Đáng chú ý / Định lý Xuất sắc) do Carl Friedrich Gauss công bố năm 1827. Định lý này thay đổi căn bản cách nhìn về hình học bề mặt.
 
-Nội dung cốt lõi của định lý khẳng định rằng độ cong Gauss $$K$$ — mặc dù ban đầu được định nghĩa thông qua cách bề mặt nhúng trong không gian 3 chiều — thực chất là một *bất biến nội tại*. Nghĩa là $$K$$ hoàn toàn có thể tính được chỉ từ dạng cơ bản thứ nhất (các phép đo độ dài và góc ngay trên bề mặt) mà không cần biết bề mặt nằm trong không gian bao quanh như thế nào.
+Nội dung phần chính của định lý khẳng định rằng độ cong Gauss $$K$$ — mặc dù ban đầu được định nghĩa thông qua cách bề mặt nhúng trong không gian 3 chiều — thực chất là một *bất biến nội tại*. Nghĩa là $$K$$ hoàn toàn có thể tính được chỉ từ dạng cơ bản thứ nhất (các phép đo độ dài và góc ngay trên bề mặt) mà không cần biết bề mặt nằm trong không gian bao quanh như thế nào.
 
 > [!NOTE]
-> **Góc nhìn của con kiến trên bề mặt quả bóng:**
+> **Cách nhìn của con kiến trên bề mặt quả bóng:**
 > Một con kiến sống trên bề mặt quả bóng là sinh vật 2 chiều: nó không quan sát được chiều thứ ba và không nhìn thấy quả bóng từ bên ngoài. Tuy nhiên, Theorema Egregium khẳng định rằng con kiến **vẫn có thể tính chính xác độ cong Gauss của quả bóng** chỉ bằng cách đo độ dài và góc của các hình vẽ ngay trên bề mặt.
 
 Điều này cho thấy độ cong Gauss là một thuộc tính nội tại của bản thân bề mặt, chứ không phụ thuộc vào cách quan sát từ không gian ngoài. Để tiếp cận định lý, trước hết ta khảo sát *ánh xạ Gauss* — ánh xạ gán mỗi điểm trên bề mặt với vector pháp tuyến đơn vị tại điểm đó (xem như một điểm trên mặt cầu đơn vị). Độ cong Gauss chính là tỷ lệ biến đổi diện tích có dấu của ánh xạ này.

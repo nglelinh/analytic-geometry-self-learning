@@ -9,7 +9,7 @@ owner: "Hình học Vi phân"
 
 Cầm một cuốn sách trên bàn rồi thử hai thao tác: đầu tiên xoay cuốn sách $$90^\circ$$ quanh trục ngang (hướng mặt về phía bạn), sau đó xoay $$90^\circ$$ quanh trục thẳng đứng. Bây giờ đặt lại như cũ và làm **ngược thứ tự**: xoay trục thẳng đứng trước, rồi mới xoay trục ngang. Cuốn sách rơi vào hai tư thế khác hẳn nhau! Tập hợp tất cả các phép xoay 3D ấy ($$SO(3)$$) không chỉ là một nhóm đại số không giao hoán — nó còn là một **đa tạp trơn cong 3 chiều**, nơi ta có thể xoay liên tục từng phần nghìn độ một!
 
-Vào cuối thế kỷ 19, nhà toán học Na Uy **Sophus Lie** đã phát hiện một bí mật làm chấn động cả đại số lẫn hình học: thay vì đánh vật trực tiếp với đa tạp cong phi tuyến $$G$$ (**Nhóm Lie**), ta chỉ cần nhìn sát vào **mặt phẳng tiếp tuyến tại đúng một điểm duy nhất** — phần tử đơn vị $$e$$ (**Đại số Lie** $$\mathfrak{g}$$)! Bằng một phép toán song tuyến tính đơn giản mang tên **dấu ngoặc Lie** $$[X, Y] = XY - YX$$ và cầu nối **ánh xạ mũ** $$\exp$$, không gian phẳng nhỏ bé ấy mã hóa gần như trọn vẹn cấu trúc của cả nhóm đối xứng khổng lồ!
+Vào cuối thế kỷ 19, nhà toán học Na Uy **Sophus Lie** đã phát hiện một bí mật làm chấn động cả đại số lẫn hình học: thay vì đánh vật trực tiếp với đa tạp cong phi tuyến $$G$$ (**Nhóm Lie**), ta chỉ cần nhìn sát vào **mặt phẳng tiếp tuyến tại đúng một điểm duy nhất** — phần tử đơn vị $$e$$ (**Đại số Lie** $$\mathfrak{g}$$)! Bằng một phép toán song tuyến tính đơn giản mang tên **dấu ngoặc Lie** $$[X, Y] = XY - YX$$ và liên kết **ánh xạ mũ** $$\exp$$, không gian phẳng nhỏ bé ấy mã hóa gần như trọn vẹn cấu trúc của cả nhóm đối xứng khổng lồ!
 
 **Mạch bài học:** Kiến thức cần nhớ (cuộc hôn nhân Đại số + Đa tạp, Đại số Lie, Ánh xạ mũ & Định lý Noether) → Trực giác đối xứng liên tục, tuyến tính hóa và thí nghiệm cuốn sách → Định nghĩa hình thức → Ví dụ tính tay làm từng bước: tính móc Lie $$[L_x, L_y] = L_z$$ của $$\mathfrak{so}(3)$$ và khai triển $$\exp(\theta L_z)$$ ra đúng ma trận quay $$R_z(\theta)$$ → Giải thích: 4 bước nối Đại số Lie phẳng với Nhóm Lie cong (và phân biệt $$SU(2)$$ vs. $$SO(3)$$) → Ứng dụng, Video & Bài tập.
 
@@ -23,7 +23,7 @@ Trong toán học, **nhóm** mô tả đối xứng (có phép hợp và nghịc
 ### 2. Đại số Lie $$\mathfrak{g} = T_e G$$ — "bộ điều khiển vận tốc" của nhóm
 Tại phần tử đơn vị $$e \in G$$, không gian tiếp tuyến $$\mathfrak{g} = T_e G$$ là một **không gian vector phẳng** chứa các phép biến đổi vô cùng nhỏ (như vận tốc góc trong $$\mathfrak{so}(3)$$). Tuy mất đi phép nhân nhóm phi tuyến, $$\mathfrak{g}$$ giữ lại đúng phần "sai khác không giao hoán" thông qua **dấu ngoặc Lie** $$[X, Y]$$ thỏa tính phản đối xứng và đồng nhất thức Jacobi.
 
-### 3. Cầu nối Ánh xạ mũ $$\exp : \mathfrak{g} \to G$$ và sức mạnh trong Vật lý–Kỹ thuật
+### 3. Liên kết Ánh xạ mũ $$\exp : \mathfrak{g} \to G$$ và sức mạnh trong Vật lý–Kỹ thuật
 Ánh xạ mũ biến một vận tốc không đổi $$X \in \mathfrak{g}$$ thành phép biến đổi hữu hạn $$\exp(tX) \in G$$. Trong vật lý, Định lý Noether gắn mỗi chiều của đại số Lie đối xứng với một **định luật bảo toàn** (đối xứng quay $$SO(3) \leftrightarrow$$ bảo toàn mô-men động lượng); trong robot và SLAM, tối ưu trên $$\mathfrak{se}(3)$$ giúp tránh hoàn toàn hiện tượng khóa khớp (*gimbal lock*)!
 
 ---
@@ -176,7 +176,7 @@ Mọi số hạng hiệu chỉnh bậc cao đều chỉ viết bằng **dấu ng
 Hai nhóm Lie có thể có **đại số Lie đẳng cấu hệt nhau** nhưng **tôpô toàn cục khác nhau**! Ví dụ kinh điển nhất trong vật lý lượng tử là $$\mathfrak{su}(2) \cong \mathfrak{so}(3)$$ (cả hai đều 3 chiều với cùng bảng móc Lie): nhưng $$SU(2)$$ là mặt cầu 3 chiều $$S^3$$ (đơn liên), còn $$SO(3) \cong S^3 / \{\pm 1\}$$ là không gian xạ ảnh $$\mathbb{RP}^3$$ — khiến một hạt spin-$$1/2$$ (electron) phải quay trọn **$$720^\circ$$** mới trở về đúng trạng thái ban đầu!
 
 #### Bước 4: Định lý Lie thứ ba — phân loại mọi đối xứng liên tục
-Nhờ cầu nối Nhóm $$\leftrightarrow$$ Đại số, việc phân loại mọi nhóm Lie đơn compact (những khối gạch cơ bản của vật lý hạt và hình học) quy về bài toán đại số tuyến tính phân loại đại số Lie đơn của Killing và Cartan (4 họ cổ điển $$A_n, B_n, C_n, D_n$$ cùng 5 ngoại lệ $$G_2, F_4, E_6, E_7, E_8$$)!
+Nhờ liên kết Nhóm $$\leftrightarrow$$ Đại số, việc phân loại mọi nhóm Lie đơn compact (những khối gạch cơ bản của vật lý hạt và hình học) quy về bài toán đại số tuyến tính phân loại đại số Lie đơn của Killing và Cartan (4 họ cổ điển $$A_n, B_n, C_n, D_n$$ cùng 5 ngoại lệ $$G_2, F_4, E_6, E_7, E_8$$)!
 
 Tóm tắt từ điển Nhóm Lie – Đại số Lie:
 

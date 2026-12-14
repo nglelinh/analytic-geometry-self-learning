@@ -41,7 +41,7 @@ Khóa học gồm **10 chương (37 bài giảng tiếng Việt và 10 bài chuy
 
 **Kiến thức cần biết trước:** Giải tích nhiều biến (đạo hàm riêng, quy tắc chuỗi, ma trận Jacobi, định lý hàm ngược) và Đại số tuyến tính (không gian vector, trị riêng, dạng toàn phương đối xứng). Toàn bộ nền tảng này — đặc biệt là khái niệm covector và tập mở tô-pô — được giảng lại có hệ thống tại [Chương 00]({{ site.baseurl }}/contents/vi/chapter00/) (6 bài).
 
-| Đối tượng người học | Lộ trình đề xuất | Trọng tâm cốt lõi cần nắm vững |
+| Đối tượng người học | Lộ trình đề xuất | Trọng tâm chính cần nắm vững |
 |---|---|---|
 | **Sinh viên Toán & Vật lý Lý thuyết** | Học tuần tự **Chương 00 $$\rightarrow$$ Chương 08**, đọc mở rộng Chương 09 | Khung Frenet, hai dạng cơ bản, [Theorema Egregium]({{ site.baseurl }}/contents/vi/chapter04/lecture-08-gauss-map-theorema-egregium/), dạng vi phân, đạo hàm hiệp biến, [Độ cong Riemann]({{ site.baseurl }}/contents/vi/chapter07/lecture-13-riemann-curvature/) và [Không–thời gian]({{ site.baseurl }}/contents/vi/chapter08/lecture-16-spacetime-geometry/) |
 | **Kỹ sư Đồ họa 3D, Thị giác Máy tính, Robot & AI** | Chương 00–04 $$\rightarrow$$ Chương 07–08 $$\rightarrow$$ Chuỗi bài *Ứng dụng hiện đại 2022–2026* | Biểu diễn mặt ẩn SDF & Gaussian Splatting, độ cong rời rạc trên lưới/đồ thị, tối ưu trên đa tạp (Riemannian Adam / Geoopt), mạng đẳng biến và động học robot trên $$SE(3)$$ |

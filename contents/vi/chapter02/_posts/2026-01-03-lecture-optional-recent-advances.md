@@ -22,13 +22,13 @@ Bài đọc thêm này không đi vào chi tiết lập trình GPU, mà nối tr
 
 ## Kiến thức cần nhớ: Bề mặt Ẩn (SDF), NeuS và Gaussian Splatting là gì?
 
-Để nhìn xuyên qua các thuật ngữ đồ họa AI và thấy đúng toán học của Chương 2 đằng sau chúng, hãy nắm ba trụ cột:
+Để nhìn xuyên qua các thuật ngữ đồ họa AI và thấy đúng toán học của Chương 2 đằng sau chúng, hãy nắm ba phần chính:
 
 ### 1. Hàm Khoảng cách Có dấu (SDF) và Phương trình Eikonal
 Một **SDF** gán cho mỗi điểm $$\mathbf{x} \in \mathbb{R}^3$$ khoảng cách ngắn nhất từ $$\mathbf{x}$$ tới bề mặt (mang dấu âm nếu ở trong vật thể, dương nếu ở ngoài, và bằng $$0$$ ngay trên bề mặt). Nhờ Định lý Hàm Ẩn (Bài 0.2), chỉ cần $$\nabla \mathrm{SDF} \neq \mathbf{0}$$ trên tập đồng mức không, ta tự động có một bề mặt chính quy với pháp tuyến đơn vị $$\mathbf{n} = \nabla \mathrm{SDF}$$ (vì SDF chuẩn luôn thỏa **phương trình Eikonal** $$\|\nabla \mathrm{SDF}\| = 1$$!).
 
 ### 2. NeuS — Khử lệch hình học trong Kết xuất Thể tích
-Trong kết xuất thể tích (như NeRF), tia sáng đi qua đám mây mật độ mờ. Nếu gắn mật độ trực tiếp vào SDF một cách ngây thơ, trọng số tích lũy sẽ bị lệch khỏi mặt đồng mức không $$f = 0$$. **NeuS** thiết kế hàm mật độ dựa trên đạo hàm của hàm logistic sao cho đỉnh trọng số rơi *đúng tuyệt đối* lên mặt đồng mức không, biến ảnh đa góc nhìn thành bề mặt hình học sắc nét.
+Trong kết xuất thể tích (như NeRF), tia sáng đi qua đám mây mật độ mờ. Nếu gắn mật độ trực tiếp vào SDF một cách ngây thơ, trọng số tích lũy sẽ bị lệch khỏi mặt đồng mức không $$f = 0$$. **NeuS** thiết kế hàm mật độ dựa trên đạo hàm của hàm logistic sao cho đỉnh trọng số rơi *đúng tuyệt đối* lên mặt đồng mức không, biến ảnh đa cách nhìn thành bề mặt hình học sắc nét.
 
 ### 3. 3D và 2D Gaussian Splatting — Trở về với Mặt phẳng Tiếp tuyến
 **3D Gaussian Splatting (2023)** thay mạng nơ-ron chậm bằng hàng trăm nghìn khối elipxôit 3D mang màu sắc và độ mờ, chiếu thẳng lên màn hình ở tốc độ trên 100 khung hình/giây. Tuy nhiên các khối 3D "bồng bềnh" khó xác định pháp tuyến bề mặt chính xác — nên **2D Gaussian Splatting (2024)** ép dẹt một trục của ma trận hiệp phương sai $$\Sigma$$ về $$0$$, biến mỗi phần tử thành một **mảnh đĩa tiếp tuyến 2D** áp sát bề mặt!
@@ -129,7 +129,7 @@ Trong thị giác máy tính, tái tạo bề mặt 3D từ nhiều góc chụp 
 
 **Bài 2.** Nếu một mô hình học SDF cho ra $$\nabla f \approx 0$$ trên một vùng của tập đồng mức không, định lý hàm ẩn cho biết điều gì? Vùng đó có thể tương ứng với những đặc trưng hình học không trơn nào (như cạnh sắc, đỉnh nhọn hay tự cắt)?
 
-**Bài 3.** Phân biệt bằng lời giữa *ảnh hiển thị tốt từ một góc nhìn* và *bề mặt hình học đúng*. Giải thích vì sao 3D Gaussian Splatting có lợi thế về tốc độ kết xuất nhưng thường kém chính xác hơn SDF về hình học bề mặt, và vì sao các nghiên cứu năm 2024 tìm cách khắc phục hạn chế này.
+**Bài 3.** Phân biệt bằng lời giữa *ảnh hiển thị tốt từ một cách nhìn* và *bề mặt hình học đúng*. Giải thích vì sao 3D Gaussian Splatting có lợi thế về tốc độ kết xuất nhưng thường kém chính xác hơn SDF về hình học bề mặt, và vì sao các nghiên cứu năm 2024 tìm cách khắc phục hạn chế này.
 
 ---
 

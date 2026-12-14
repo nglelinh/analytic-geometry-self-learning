@@ -12,7 +12,7 @@ lesson_type: optional
 
 Một bức ảnh khuôn mặt độ phân giải $$256 \times 256$$ ảnh xám sống trong không gian $$\mathbb{R}^{65\,536}$$ — một không gian khổng lồ có hơn sáu mươi lăm nghìn chiều! Nếu các khuôn mặt người phân bố ngẫu nhiên khắp $$\mathbb{R}^{65\,536}$$, mọi mô hình AI trên Trái Đất đều bất lực vì "lời nguyền số chiều". Thế nhưng thực tế các mô hình học sâu lại học được chỉ từ vài nghìn đến vài triệu mẫu. Tại sao? Bởi vì mọi khuôn mặt thực chỉ xoay quanh vài chục bậc tự do (góc quay đầu, ánh sáng, biểu cảm) — tức là chúng nằm gọn trên một **đa tạp trơn chiều thấp** uốn lượn bên trong không gian hàng vạn chiều đó!
 
-Bài đọc thêm này không thay thế các bài nền tảng trước đó. Đại số tuyến tính, giải tích đa biến, tô-pô và phương trình vi phân vẫn là ngôn ngữ bắt buộc; nội dung dưới đây minh họa cách các công cụ ấy trở thành xương sống của **học máy hình học** và **hình học thông tin** trong giai đoạn 2022–2026.
+Bài đọc thêm này không thay thế các bài nền tảng trước đó. Đại số tuyến tính, giải tích đa biến, tô-pô và phương trình vi phân vẫn là ngôn ngữ bắt buộc; nội dung dưới đây minh họa cách các công cụ ấy trở thành phần chính của **học máy hình học** và **hình học thông tin** trong giai đoạn 2022–2026.
 
 **Mạch bài học:** Kiến thức cần nhớ (giả thuyết đa tạp, học sâu hình học 5G, hình học thông tin Fisher–Rao) → Trực giác Swiss roll và các công trình 2022–2026 → Định nghĩa hình thức → Giải thích: tự tay tính khoảng cách nội tại vs. ngoại tại trên Swiss roll và tính metric Fisher–Rao cho phân bố chuẩn 1D → Ứng dụng và Bài tập.
 

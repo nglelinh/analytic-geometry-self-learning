@@ -93,7 +93,7 @@ Thay vì tối ưu một điểm trên nhóm Lie, các mô hình phân tử bu�
 #### Bước 3: Tích phân đường trắc địa ánh sáng trong EHT (2022)
 Từ hình ảnh vòng sáng radio của lỗ đen Sagittarius A\*, nhóm EHT tạo ra thư viện hàng chục nghìn mô phỏng GRMHD với nhiều giá trị spin lỗ đen khác nhau, rồi dùng ray-tracing tương đối tính (tích phân số phương trình $$\ddot{x}^\mu + \Gamma^\mu_{\nu\lambda}\dot{x}^\nu\dot{x}^\lambda = 0$$ cho hàng triệu tia sáng) để tìm mô hình khớp nhất với dữ liệu thực nghiệm!
 
-Tóm tắt cầu nối Chương 8 sang thực tiễn 2022–2024:
+Tóm tắt liên kết Chương 8 sang thực tiễn 2022–2024:
 
 $$
 \text{Nhóm Lie } SE(3) \text{ \& Metric Lorentz}
@@ -134,7 +134,7 @@ Trong kỹ thuật robot, odometry thị giác và SLAM hiện đại thực hi�
 
 **Bài 2.** Một cánh tay robot cần đưa khâu cuối từ tư thế $$g_1$$ sang tư thế $$g_2$$. Mô tả quỹ đạo $$t\mapsto g_1\exp(t\xi)$$ với $$\xi=\log(g_1^{-1}g_2)$$ như một chuyển động xoắn ốc (helix) của gốc tọa độ trong không gian Euclid. Đường cong này có phải đường trắc địa của một metric Riemann bất biến trái trên $$SE(3)$$ không?
 
-**Bài 3.** Suy ngẫm: Định lý Noether chỉ ra đối xứng liên tục dẫn đến định luật bảo toàn, còn *Equiformer* tích hợp sẵn đối xứng vào kiến trúc mạng. Hai góc nhìn này gặp nhau ở đâu khi huấn luyện một mô hình dự đoán trường lực phân tử?
+**Bài 3.** Suy ngẫm: Định lý Noether chỉ ra đối xứng liên tục dẫn đến định luật bảo toàn, còn *Equiformer* tích hợp sẵn đối xứng vào kiến trúc mạng. Hai cách nhìn này gặp nhau ở đâu khi huấn luyện một mô hình dự đoán trường lực phân tử?
 
 ---
 

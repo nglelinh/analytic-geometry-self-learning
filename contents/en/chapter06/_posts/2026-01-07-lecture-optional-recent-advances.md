@@ -12,7 +12,7 @@ Stand on the equator in Quito holding a spear pointed due south, walk a quarter 
 
 ## Key ideas: Connections, Gauges, and Spherical Tensors in Modern AI
 
-Three pillars of Chapter 06 explain why modern 3D molecular and surface neural networks look so much like differential geometry:
+Three main parts of Chapter 06 explain why modern 3D molecular and surface neural networks look so much like differential geometry:
 
 1. **Tensors & Coordinate-Free Meaning:** A physical quantity does not depend on how an observer tilts their axes. Under a rotation $$R \in SO(3)$$, a **type-0** scalar (like molecular energy) stays unchanged, a **type-1** vector (like atomic force) rotates by $$R$$, and a **type-2** tensor (like stress) rotates by $$R(\cdot)R^\top$$.
 2. **Affine Connections & Parallel Transport:** Because $$T_p M$$ and $$T_q M$$ are distinct vector spaces, differentiating or aggregating a vector field requires a connection $$\nabla$$ (Christoffel symbols $$\Gamma^k_{ij}$$) that defines parallel transport $$\nabla_{\dot\gamma} V = 0$$ along paths—and on a mesh, transports a neighbor's tangent feature to vertex $$p$$ before summing.

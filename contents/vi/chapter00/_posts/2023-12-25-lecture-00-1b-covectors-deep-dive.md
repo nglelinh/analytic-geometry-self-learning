@@ -24,10 +24,10 @@ Hiểu rõ **covector** (hay 1-dạng — 1-form) mở khóa đồng loạt năm
 
 ## Kiến thức cần nhớ: Không gian Đối ngẫu, Phân thớ $$T^*M$$ và Hình học Symplectic là gì?
 
-Để nhìn rõ vị trí của covector trên bản đồ toán học và vật lý hiện đại, hãy nắm ba trụ cột sau:
+Để nhìn rõ vị trí của covector trên bản đồ toán học và vật lý hiện đại, hãy nắm ba phần chính sau:
 
 ### 1. Không gian Đối ngẫu ($$V^*$$) — Thế giới của các phép đo tuyến tính
-Mọi không gian vector $$V$$ đều có một "bản sao soi gương" gọi là **không gian đối ngẫu $$V^*$$**, gồm mọi phiếm hàm tuyến tính $$\alpha: V \to \mathbb{R}$$. Điểm cốt lõi cần nắm: ta có thể đo một vector bằng một covector ($$\alpha(\mathbf{v}) \in \mathbb{R}$$) mà **không hề cần đến tích vô hướng hay góc vuông**! Chỉ khi có thêm tensor metric $$g$$, ta mới ghép đôi tự nhiên được vector với covector (phép *nâng–hạ chỉ số* trong đại số tensor).
+Mọi không gian vector $$V$$ đều có một "bản sao soi gương" gọi là **không gian đối ngẫu $$V^*$$**, gồm mọi phiếm hàm tuyến tính $$\alpha: V \to \mathbb{R}$$. Điểm chính cần nắm: ta có thể đo một vector bằng một covector ($$\alpha(\mathbf{v}) \in \mathbb{R}$$) mà **không hề cần đến tích vô hướng hay góc vuông**! Chỉ khi có thêm tensor metric $$g$$, ta mới ghép đôi tự nhiên được vector với covector (phép *nâng–hạ chỉ số* trong đại số tensor).
 
 ### 2. Phân thớ Đối tiếp tuyến ($$T^*M$$) — Không gian pha của Cơ học Hamilton
 Khi gắn không gian đối ngẫu $$T_p^*M$$ lên từng điểm $$p$$ của một đa tạp $$M$$, ta thu được **phân thớ đối tiếp tuyến $$T^*M$$**. Trong vật lý cổ điển, nếu đa tạp $$M$$ là không gian vị trí $$q^i$$ của một hệ cơ học, thì vận tốc $$\dot{q}^i$$ sống trong $$TM$$, còn **động lượng tổng quát $$p_i = \partial L / \partial \dot{q}^i$$** sống chính xác trong $$T^*M$$! Chính vì thế động lượng là một *covector*, còn vận tốc là một *vector*.

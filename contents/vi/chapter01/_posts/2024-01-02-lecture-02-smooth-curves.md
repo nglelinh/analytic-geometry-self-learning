@@ -23,7 +23,7 @@ Bài giảng này giải quyết dứt điểm bài toán: *làm thế nào đ�
 
 ## Kiến thức cần nhớ: Tham số hóa, Bất biến Hình học và Tính chính quy là gì?
 
-Trước khi viết tích phân độ dài cung, hãy nhìn ba khái niệm trụ cột định hình toàn bộ lý thuyết đường cong:
+Trước khi viết tích phân độ dài cung, hãy nhìn ba khái niệm phần chính định hình toàn bộ lý thuyết đường cong:
 
 ### 1. Bất biến tái tham số hóa (Reparametrization Invariance)
 Một tính chất chỉ thực sự là **hình học** nếu nó không đổi khi ta đổi đồng hồ $$t \mapsto \tilde{t}(t)$$. Độ dài cung $$L$$ và độ cong $$\kappa$$ là bất biến hình học; còn tốc độ $$\|\gamma'(t)\|$$ hay gia tốc toàn phần $$\gamma''(t)$$ thì phụ thuộc vào cách chọn đồng hồ $$t$$.

@@ -20,7 +20,7 @@ Between 2022 and 2026, computer graphics and 3D shape analysis rediscovered thos
 
 ## Key ideas: Fundamental Forms Meet Discrete Meshes
 
-How do smooth derivatives on surfaces translate into triangle meshes and neural shape-matching networks? Three pillars bridge them.
+How do smooth derivatives on surfaces translate into triangle meshes and neural shape-matching networks? Three main parts bridge them.
 
 ### 1. The First & Second Fundamental Forms: Two Ledgers of Geometry
 **What is it?**
@@ -35,7 +35,7 @@ How do smooth derivatives on surfaces translate into triangle meshes and neural 
 **What is it?** Given a map $$F: M \to N$$ between two surfaces, its differential $$dF_p: T_p M \to T_{F(p)} N$$ is a $$2\times 2$$ (or $$3\times 2$$) **Jacobian matrix** telling you how infinitesimal triangles stretch and rotate.
 
 **What does it study?**
-- **Poisson reconstruction:** Because a predicted matrix field $$J(p)$$ on triangles might not fit together seamlessly on its own, solving the **Poisson equation** $$\Delta F = \operatorname{div}(J)$$ finds the closest globally consistent surface map $$F$$ whose differential matches $$J$$—yielding smooth, fold-free deformations even across completely different mesh triangulations!
+- **Poisson reconstruction:** Because a predicted matrix field $$J(p)$$ on triangles might not fit together smoothly on its own, solving the **Poisson equation** $$\Delta F = \operatorname{div}(J)$$ finds the closest globally consistent surface map $$F$$ whose differential matches $$J$$—yielding smooth, fold-free deformations even across completely different mesh triangulations!
 
 ### 3. Discrete Curvature on Triangle Meshes
 **What is it?** On a polyhedral mesh, every triangle is flat—so all curvature is concentrated on the **vertices** (for $$K$$) and **edges** (for $$H$$)!
@@ -49,7 +49,7 @@ How do smooth derivatives on surfaces translate into triangle meshes and neural 
 
 Imagine two shirts cut from the exact same pattern and worn by two people in different poses. The threads inside the fabric (intrinsic lengths, $$\mathrm{I}$$) barely stretch, while the folds in 3D space (extrinsic bending, $$\mathrm{II}$$) change dramatically. Any good 3D registration or animation map between two poses must honor the **first ledger** ($$\mathrm{I}$$): bend the body naturally without rubbery stretching!
 
-**Neural Jacobian Fields** take this geometric lesson to heart. Rather than asking a neural network to output raw vertex coordinates $$(x_i, y_i, z_i)$$—which ignores mesh connectivity and breaks down when you remesh the surface—the network predicts a local linear transformation (Jacobian $$J_t$$) on each triangle, then integrates those local deformations globally via a Poisson solve. Because Jacobians live intrinsically on tangent planes, the trained network transfers seamlessly across meshes with completely different resolutions and triangulations.
+**Neural Jacobian Fields** take this geometric lesson to heart. Rather than asking a neural network to output raw vertex coordinates $$(x_i, y_i, z_i)$$—which ignores mesh connectivity and breaks down when you remesh the surface—the network predicts a local linear transformation (Jacobian $$J_t$$) on each triangle, then integrates those local deformations globally via a Poisson solve. Because Jacobians live intrinsically on tangent planes, the trained network transfers smoothly across meshes with completely different resolutions and triangulations.
 
 ![The sign of Gaussian curvature on model surfaces.](https://upload.wikimedia.org/wikipedia/commons/6/61/Gaussian_curvature.svg)
 *Figure 1. Principal-curvature lines: the geometric picture of diagonalising the second form with respect to the first. Wikimedia Commons, open licence.*

@@ -9,7 +9,7 @@ owner: "Hình học Vi phân"
 
 Hãy thử một thí nghiệm tưởng tượng trên quả địa cầu: bạn đứng ở Bắc Cực, cầm một ngọn giáo chỉ thẳng về phía kinh tuyến $$0^\circ$$ (London). Bây giờ bạn đi thẳng xuống Xích đạo, luôn giữ ngọn giáo **song song với chính nó** (không xoay cổ tay). Đến Xích đạo, bạn rẽ trái đi $$90^\circ$$ dọc Xích đạo về phía Đông (vẫn giữ ngọn giáo luôn hướng về phía Nam, vuông góc với đường đi). Cuối cùng, bạn đi thẳng dọc kinh tuyến $$90^\circ$$ Đông trở lại Bắc Cực. Khi đặt chân về đúng điểm xuất phát, hãy nhìn ngọn giáo trên tay: **nó đã xoay đúng $$90^\circ$$ so với hướng ban đầu!**
 
-Nghịch lý thú vị đó tiết lộ một sự thật nền tảng của hình học vi phân: trên đa tạp cong, không hề tồn tại khái niệm "song song toàn cục", và bạn thậm chí **không thể trừ trực tiếp** hai vector nằm ở hai điểm khác nhau vì chúng sống trong hai mặt phẳng tiếp tuyến khác nhau! Để làm phép tính vi phân trên không gian cong, Tullio Levi-Civita (1917) và Jean-Louis Koszul (1950) đã xây dựng khái niệm **Liên kết (Connection)** và **Đạo hàm hiệp biến (Covariant Derivative)** — chiếc cầu nối giữa các không gian tiếp tuyến lân cận nhau.
+Nghịch lý thú vị đó tiết lộ một sự thật nền tảng của hình học vi phân: trên đa tạp cong, không hề tồn tại khái niệm "song song toàn cục", và bạn thậm chí **không thể trừ trực tiếp** hai vector nằm ở hai điểm khác nhau vì chúng sống trong hai mặt phẳng tiếp tuyến khác nhau! Để làm phép tính vi phân trên không gian cong, Tullio Levi-Civita (1917) và Jean-Louis Koszul (1950) đã xây dựng khái niệm **Liên kết (Connection)** và **Đạo hàm hiệp biến (Covariant Derivative)** — chiếc liên kết giữa các không gian tiếp tuyến lân cận nhau.
 
 **Mạch bài học:** Kiến thức cần nhớ (vì sao đạo hàm thường hỏng, vận chuyển song song, liên kết Levi-Civita) → Trực giác đi bộ cầm cờ & ký hiệu Christoffel → Định nghĩa hình thức & đường trắc địa $$\nabla_{\dot\gamma}\dot\gamma = 0$$ → Ví dụ tính tay làm từng bước: tính tường minh $$\Gamma^r_{\theta\theta} = -r$$, $$\Gamma^\theta_{r\theta} = 1/r$$ trong tọa độ cực và kiểm tra tam giác cầu $$90^\circ$$ → Giải thích: 4 bước chứng minh định lý cơ bản của hình học Riemann (tính duy nhất của liên kết Levi-Civita) → Ứng dụng, Video & Bài tập.
 
@@ -24,7 +24,7 @@ Trong $$\mathbb{R}^n$$, mọi không gian tiếp tuyến đều trùng với ch�
 Một liên kết affine $$\nabla_X Y$$ đo tốc độ biến thiên thực sự của trường vector $$Y$$ dọc theo hướng $$X$$. Trong tọa độ địa phương, nó bằng đạo hàm thường cộng thêm **số hạng hiệu chỉnh Christoffel** $$\Gamma^k_{ij}$$ đo tốc độ các vector cơ sở $$\partial_j$$ tự bẻ hướng theo lưới tọa độ. Bản thân $$\Gamma^k_{ij}$$ không phải tensor, nhưng tổ hợp $$\nabla_i Y^k = \partial_i Y^k + \Gamma^k_{ij} Y^j$$ lại là một **tensor thực sự**!
 
 ### 3. Định lý cơ bản của hình học Riemann: Liên kết Levi-Civita
-Trên một đa tạp có trang bị metric $$g$$, trong vô số liên kết có thể chọn, tồn tại **duy nhất một** liên kết vừa **không xoắn** ($$\Gamma^k_{ij} = \Gamma^k_{ji}$$) vừa **bảo toàn độ dài và góc khi vận chuyển song song** ($$\nabla g = 0$$). Đó chính là **liên kết Levi-Civita** — nền móng trực tiếp sinh ra đường trắc địa và tensor độ cong Riemann ở Bài 13.
+Trên một đa tạp có trang bị metric $$g$$, trong vô số liên kết có thể chọn, tồn tại **duy nhất một** liên kết vừa **không xoắn** ($$\Gamma^k_{ij} = \Gamma^k_{ji}$$) vừa **bảo toàn độ dài và góc khi vận chuyển song song** ($$\nabla g = 0$$). Đó chính là **liên kết Levi-Civita** — cơ sở trực tiếp sinh ra đường trắc địa và tensor độ cong Riemann ở Bài 13.
 
 ---
 
@@ -32,7 +32,7 @@ Trên một đa tạp có trang bị metric $$g$$, trong vô số liên kết c�
 
 Trong không gian phẳng $$\mathbb{R}^n$$, việc so sánh hai vector đặt tại hai điểm khác nhau rất đơn giản: ta chỉ cần tịnh tiến song song một vector đến gốc của vector kia rồi so sánh từng thành phần. Vì không gian phẳng, phép tịnh tiến không phụ thuộc vào đường đi, và đạo hàm của một trường vector đơn giản là lấy đạo hàm từng thành phần tọa độ.
 
-Tuy nhiên, trên một đa tạp cong (chẳng hạn mặt cầu), khái niệm "song song" phụ thuộc vào đường đi. Để thực hiện phép tính vi phân trên đa tạp cong, ta cần một quy tắc liên hệ giữa các không gian tiếp tuyến tại những điểm lân cận nhau gọi là *Liên kết* (Connection), cho phép định nghĩa *Đạo hàm hiệp biến* (Covariant Derivative). Bài giảng này trình bày khái niệm đạo hàm hiệp biến, vai trò của các ký hiệu Christoffel dưới góc nhìn hiện đại, và định nghĩa lại đường trắc địa một cách gọn gàng: đường cong có vector vận tốc song song dọc theo chính nó.
+Tuy nhiên, trên một đa tạp cong (chẳng hạn mặt cầu), khái niệm "song song" phụ thuộc vào đường đi. Để thực hiện phép tính vi phân trên đa tạp cong, ta cần một quy tắc liên hệ giữa các không gian tiếp tuyến tại những điểm lân cận nhau gọi là *Liên kết* (Connection), cho phép định nghĩa *Đạo hàm hiệp biến* (Covariant Derivative). Bài giảng này trình bày khái niệm đạo hàm hiệp biến, vai trò của các ký hiệu Christoffel dưới cách nhìn hiện đại, và định nghĩa lại đường trắc địa một cách gọn gàng: đường cong có vector vận tốc song song dọc theo chính nó.
 
 ## 2. Giải thích Trực quan
 

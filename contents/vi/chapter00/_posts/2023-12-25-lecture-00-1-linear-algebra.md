@@ -11,7 +11,7 @@ owner: "Hình học Vi phân"
 
 Nếu bạn đứng trên một quả bóng khổng lồ và dùng kính lúp phóng to đúng một milimet vuông ngay dưới chân mình, bề mặt cong bỗng duỗi thẳng thành một mảnh mặt phẳng. Toàn bộ chiến lược của **Hình học Vi phân** nằm ở đúng cú phóng to đó — chiến lược **"chia để trị"**: ta cắt một không gian cong phức tạp thành vô số mảnh phẳng vô cùng nhỏ (các *không gian tiếp tuyến*), dùng **Đại số Tuyến tính** để tính toán trên từng mảnh phẳng ấy, rồi dùng Giải tích ghép các mảnh lại để đo độ cong toàn cục.
 
-Nếu Giải tích là con dao mổ giúp ta nhìn vào quy mô vi phân, thì Đại số Tuyến tính là bộ ngữ pháp để nói chuyện về không gian tiếp tuyến, tensor và độ cong. Nắm vững bốn khái niệm cốt lõi ở đây — **vector**, **covector**, **tích vô hướng (metric)** và **trị riêng** — bạn sẽ thấy hầu hết các công thức đáng sợ của hình học Riemann thực chất chỉ là đại số tuyến tính năm nhất được đặt lên từng điểm của một bề mặt cong.
+Nếu Giải tích là con dao mổ giúp ta nhìn vào quy mô vi phân, thì Đại số Tuyến tính là bộ ngữ pháp để nói chuyện về không gian tiếp tuyến, tensor và độ cong. Nắm vững bốn khái niệm chính ở đây — **vector**, **covector**, **tích vô hướng (metric)** và **trị riêng** — bạn sẽ thấy hầu hết các công thức đáng sợ của hình học Riemann thực chất chỉ là đại số tuyến tính năm nhất được đặt lên từng điểm của một bề mặt cong.
 
 **Mạch bài học:** Kiến thức cần nhớ (không gian vector, không gian đối ngẫu, tensor & metric) → Không gian vector và quy ước Einstein → Không gian đối ngẫu và covector → Giải thích: tự tay đổi cơ sở, kiểm tra bất biến $$\alpha(\mathbf{v})$$ và tìm trị riêng của ma trận đối xứng $$2\times 2$$ → Tích tensor, metric và trị riêng trong hình học.
 
@@ -19,7 +19,7 @@ Nếu Giải tích là con dao mổ giúp ta nhìn vào quy mô vi phân, thì �
 
 ## Kiến thức cần nhớ: Đại số Tuyến tính trong Hình học Vi phân nghiên cứu những gì?
 
-Với người tốt nghiệp đại học đã từng học đại số tuyến tính qua ma trận và hệ phương trình, hình học vi phân nhìn lại đại số tuyến tính theo **ba trụ cột không phụ thuộc hệ tọa độ**:
+Với người tốt nghiệp đại học đã từng học đại số tuyến tính qua ma trận và hệ phương trình, hình học vi phân nhìn lại đại số tuyến tính theo **ba phần chính không phụ thuộc hệ tọa độ**:
 
 ### 1. Không gian Vector ($$V$$) và Không gian Đối ngẫu ($$V^*$$)
 Trong hình học, một **vector** là một đối tượng hình học thuần túy (như vận tốc của một hạt tại điểm $$p$$) tồn tại *trước* khi bạn chọn hệ trục tọa độ. Khi đặt lên một hệ cơ sở, nó mới hiện ra dưới dạng cột số phản biến $$v^i$$. Song hành với $$V$$ là **không gian đối ngẫu $$V^*$$** chứa các **covector** (dụng cụ đo tuyến tính $$\alpha: V \to \mathbb{R}$$), vốn là ngôn ngữ tự nhiên của vi phân $$df$$ và gradient.
@@ -167,11 +167,11 @@ Khi một ánh xạ tuyến tính tác động lên một vector, thông thườ
 - **Vector riêng:** Phương không thay đổi dưới tác động của ánh xạ.
 - **Trị riêng:** Hệ số co giãn tương ứng dọc theo phương đó.
 
-Trong Hình học Vi phân, khái niệm này xuất hiện trực tiếp khi nghiên cứu **độ cong chính** (principal curvatures): các phương cong chính chính là các vector riêng của toán tử hình dáng (shape operator).
+Trong Hình học Vi phân, khái niệm này xuất hiện trực tiếp khi nghiên cứu **độ cong chính** (principal curvatures): các phương cong chính là các vector riêng của toán tử hình dáng (shape operator).
 
 ## 8. Tổng kết
 
-Đại số Tuyến tính cung cấp bốn công cụ cốt lõi cho Hình học Vi phân:
+Đại số Tuyến tính cung cấp bốn công cụ chính cho Hình học Vi phân:
 1.  **Vector:** Mô tả hướng và vận tốc (không gian tiếp tuyến).
 2.  **Covector:** Mô tả tốc độ biến thiên của hàm số (gradient, vi phân).
 3.  **Tích vô hướng:** Đo độ dài và góc (metric).

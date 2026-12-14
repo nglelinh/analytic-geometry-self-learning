@@ -68,7 +68,7 @@ Chính dấu trừ này tạo ra ba loại khoảng cách khác nhau giữa các
 
 ### 2.3. Hấp dẫn là Hình học
 
-Cơ học Newton mô tả Trái Đất hút quả táo bằng một lực tác dụng từ xa. Thuyết tương đối rộng nhìn nhận khác: khối lượng Trái Đất làm cong không-thời gian xung quanh, còn quả táo rơi tự do đơn giản chuyển động dọc theo đường trắc địa trong không-thời gian cong đó. Từ góc nhìn hình học, hấp dẫn không phải lực tác dụng theo nghĩa Newton mà là biểu hiện độ cong của đa tạp Lorentz.
+Cơ học Newton mô tả Trái Đất hút quả táo bằng một lực tác dụng từ xa. Thuyết tương đối rộng nhìn nhận khác: khối lượng Trái Đất làm cong không-thời gian xung quanh, còn quả táo rơi tự do đơn giản chuyển động dọc theo đường trắc địa trong không-thời gian cong đó. Từ cách nhìn hình học, hấp dẫn không phải lực tác dụng theo nghĩa Newton mà là biểu hiện độ cong của đa tạp Lorentz.
 
 > [!NOTE]
 > **Phép tương tự quả bóng bowling trên tấm bạt:**
@@ -154,7 +154,7 @@ Trong giới hạn trường yếu và vận tốc chậm, thành phần $$g_{00
 #### Bước 3: Khi $$r < r_s$$ — sự hoán đổi vai trò giữa Không gian và Thời gian
 Nhìn vào metric Schwarzschild khi vượt qua **chân trời sự kiện** $$r = r_s$$: hệ số $$(1 - r_s/r)$$ đổi dấu từ dương sang âm! Điều đó có nghĩa là bên trong lỗ đen, tọa độ bán kính $$r$$ trở thành **kiểu thời gian**, còn $$t$$ trở thành **kiểu không gian** — nên việc rơi vào tâm $$r = 0$$ trở thành điều tất yếu không thể tránh khỏi, hệt như việc bạn không thể ngừng tiến về tương lai!
 
-Tóm tắt cầu nối hình học vi phân – vũ trụ học:
+Tóm tắt liên kết hình học vi phân – vũ trụ học:
 
 $$
 \text{Metric Lorentz } (-,+,+,+)
@@ -230,4 +230,4 @@ Từ những đường cong trong mặt phẳng đến cấu trúc hình học c
 ---
 
 **Lời kết:**
-Phần lý thuyết cốt lõi của khóa học Hình học Vi phân khép lại tại đây, mở ra nền tảng cho các chủ đề chuyên sâu hơn trong toán học và vật lý lý thuyết. Chương tiếp theo sẽ giới thiệu các bài toán và ứng dụng trực quan của hình học vi phân trong đời sống và khoa học.
+Phần lý thuyết phần chính của khóa học Hình học Vi phân khép lại tại đây, mở ra nền tảng cho các chủ đề chuyên sâu hơn trong toán học và vật lý lý thuyết. Chương tiếp theo sẽ giới thiệu các bài toán và ứng dụng trực quan của hình học vi phân trong đời sống và khoa học.

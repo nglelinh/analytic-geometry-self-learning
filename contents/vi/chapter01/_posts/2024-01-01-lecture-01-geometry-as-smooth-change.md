@@ -29,7 +29,7 @@ Thế nhưng chỉ cần ngẩng mắt nhìn quanh, bạn sẽ thấy thiên nhi
 Với sinh viên tốt nghiệp đại học lần đầu bước vào Hình học Vi phân, bức tranh toàn ngành có thể gói gọn trong **ba bước nhảy vọt lịch sử**:
 
 ### 1. Hình học Đường cong và Mặt cổ điển (Thế kỷ XVII–XVIII: Newton, Euler, Monge)
-Đặt một đường cong $$\gamma(t)$$ hoặc một mặt cong $$\mathbf{r}(u, v)$$ vào không gian 3 chiều $$\mathbb{R}^3$$, dùng đạo hàm cấp 1 để dựng tiếp tuyến / mặt phẳng tiếp tuyến, và đạo hàm cấp 2 để đo **độ cong** và **độ xoắn**. Đây là **góc nhìn ngoại tại (extrinsic)** — đứng từ ngoài $$\mathbb{R}^3$$ nhìn vào.
+Đặt một đường cong $$\gamma(t)$$ hoặc một mặt cong $$\mathbf{r}(u, v)$$ vào không gian 3 chiều $$\mathbb{R}^3$$, dùng đạo hàm cấp 1 để dựng tiếp tuyến / mặt phẳng tiếp tuyến, và đạo hàm cấp 2 để đo **độ cong** và **độ xoắn**. Đây là **cách nhìn ngoại tại (extrinsic)** — đứng từ ngoài $$\mathbb{R}^3$$ nhìn vào.
 
 ### 2. Cuộc cách mạng Nội tại của Gauss (1827)
 Trong công trình bất hủ năm 1827, Carl Friedrich Gauss chứng minh một điều gần như không tưởng (**Theorema Egregium**): một sinh vật 2 chiều sống *bên trong* bề mặt hoàn toàn có thể đo được độ cong Gauss $$K$$ mà **không cần biết gì về không gian 3 chiều bên ngoài**, chỉ bằng thước dây và thước đo góc ngay trên mặt!
@@ -45,11 +45,11 @@ Hãy xét một thí nghiệm tư duy quen thuộc về một con kiến bò tr�
 - Ở phạm vi rất nhỏ xung quanh mình, con kiến thấy bề mặt quả táo gần như phẳng. Nếu vẽ các tam giác nhỏ và đo góc, nó sẽ thấy các quy tắc của hình học Euclid gần như đúng.
 - Nếu con kiến vẽ một tam giác rất lớn bao quanh quả táo (chẳng hạn từ cuống xuống đáy rồi vòng sang phía bên kia), nó sẽ nhận thấy tổng ba góc lớn hơn $$180^\circ$$.
 
-Từ đó, con kiến có thể kết luận rằng bề mặt mình đang sống không phẳng. Ví dụ này minh họa sự phân biệt cốt lõi giữa hai góc nhìn:
-1.  **Góc nhìn Ngoại tại (Extrinsic):** Quan sát quả táo từ bên ngoài, đặt trong không gian 3 chiều bao quanh, và nhận ra nó cong.
-2.  **Góc nhìn Nội tại (Intrinsic):** Sống ngay *trên* bề mặt quả táo mà không thể rời khỏi nó, chỉ dùng các phép đo độ dài và góc trên chính bề mặt đó để phát hiện độ cong.
+Từ đó, con kiến có thể kết luận rằng bề mặt mình đang sống không phẳng. Ví dụ này minh họa sự phân biệt chính giữa hai cách nhìn:
+1.  **Cách nhìn Ngoại tại (Extrinsic):** Quan sát quả táo từ bên ngoài, đặt trong không gian 3 chiều bao quanh, và nhận ra nó cong.
+2.  **Cách nhìn Nội tại (Intrinsic):** Sống ngay *trên* bề mặt quả táo mà không thể rời khỏi nó, chỉ dùng các phép đo độ dài và góc trên chính bề mặt đó để phát hiện độ cong.
 
-Hình học Vi phân hiện đại, đặc biệt từ công trình của Gauss và Riemann, đặt trọng tâm vào góc nhìn **nội tại**: tìm hiểu cấu trúc của không gian mà không cần giả định một không gian lớn hơn bao ngoài nó (tương tự việc ta khảo sát hình học của vũ trụ từ chính bên trong vũ trụ).
+Hình học Vi phân hiện đại, đặc biệt từ công trình của Gauss và Riemann, đặt trọng tâm vào cách nhìn **nội tại**: tìm hiểu cấu trúc của không gian mà không cần giả định một không gian lớn hơn bao ngoài nó (tương tự việc ta khảo sát hình học của vũ trụ từ chính bên trong vũ trụ).
 
 > [!TIP]
 > **Trái Đất phẳng và Trái Đất tròn:**
@@ -66,7 +66,7 @@ Phép tính vi phân đóng vai trò trung tâm vì một đối tượng cong d
 - Một đường cong uốn lượn, khi phóng to đủ gần tại một điểm, trông gần như một **đường thẳng**.
 - Một mặt cầu, mặt yên ngựa hay bề mặt Trái Đất, khi phóng to đủ gần tại một điểm, trông gần như một **mặt phẳng**.
 
-Ý tưởng cốt lõi ở đây là **xấp xỉ tuyến tính (linear approximation)**. Ta dùng đạo hàm để xác định đường thẳng tiếp tuyến (tangent line) hoặc mặt phẳng tiếp tuyến (tangent plane) — bản xấp xỉ phẳng của đối tượng hình học tại điểm đang xét. Bằng cách theo dõi các không gian tiếp tuyến này biến đổi ra sao từ điểm này sang điểm khác, ta khôi phục được thông tin về độ cong của đối tượng.
+Ý chính ở đây là **xấp xỉ tuyến tính (linear approximation)**. Ta dùng đạo hàm để xác định đường thẳng tiếp tuyến (tangent line) hoặc mặt phẳng tiếp tuyến (tangent plane) — bản xấp xỉ phẳng của đối tượng hình học tại điểm đang xét. Bằng cách theo dõi các không gian tiếp tuyến này biến đổi ra sao từ điểm này sang điểm khác, ta khôi phục được thông tin về độ cong của đối tượng.
 
 Ta có thể hình dung một người trượt ván trên một ống cong: tại mỗi thời điểm, chiếc ván tiếp xúc với mặt ống tại một điểm và nằm dọc theo một phương thẳng. Phương đó chính là tiếp tuyến, và đạo hàm là công cụ xác định hướng tiếp tuyến tại mọi điểm.
 
@@ -150,14 +150,14 @@ Nhà thám hiểm vừa đo chính xác **độ cong Gauss $$K = 1/R^2$$** của
 Hình học vi phân phát triển trực tiếp từ phép tính vi tích phân thế kỷ 17:
 - **Newton và Leibniz** xây dựng vi tích phân để giải các bài toán về chuyển động và tiếp tuyến.
 - **Euler** (thế kỷ 18) là một trong những người đầu tiên vận dụng vi tích phân để nghiên cứu độ cong của bề mặt.
-- **Monge** (người đặt nền móng cho hình học họa hình) gắn kết lý thuyết hình học với các bài toán kỹ thuật.
+- **Monge** (người làm cơ sở cho hình học họa hình) gắn kết lý thuyết hình học với các bài toán kỹ thuật.
 - **Gauss** trong chuyên khảo *Disquisitiones Generales Circa Superficies Curvas* (1827) đã thiết lập khái niệm **độ cong nội tại**, đặt nền tảng cho hình học vi phân hiện đại.
 
-Đóng góp cốt lõi của Gauss là chỉ ra rằng ta không cần nhúng một bề mặt vào không gian bao ngoài mới nghiên cứu được hình học của nó, mà có thể xác định độ cong hoàn toàn từ các phép đo ngay trên bề mặt. Tư tưởng này sau đó được Riemann mở rộng lên nhiều chiều và trở thành nền tảng toán học cho Thuyết Tương đối rộng của Einstein.
+Đóng góp phần chính của Gauss là chỉ ra rằng ta không cần nhúng một bề mặt vào không gian bao ngoài mới nghiên cứu được hình học của nó, mà có thể xác định độ cong hoàn toàn từ các phép đo ngay trên bề mặt. Tư tưởng này sau đó được Riemann mở rộng lên nhiều chiều và trở thành nền tảng toán học cho Thuyết Tương đối rộng của Einstein.
 
 ## 6. Một số ứng dụng thực tế
 
-1.  **Đồ họa máy tính và trò chơi điện tử:** Các mô hình 3D và bề mặt vật thể được xây dựng từ lưới đa giác xấp xỉ mặt trơn. Vector pháp tuyến (normal vector) là đại lượng cốt lõi để tính toán chiếu sáng và tô bóng (shading).
+1.  **Đồ họa máy tính và trò chơi điện tử:** Các mô hình 3D và bề mặt vật thể được xây dựng từ lưới đa giác xấp xỉ mặt trơn. Vector pháp tuyến (normal vector) là đại lượng chính để tính toán chiếu sáng và tô bóng (shading).
 2.  **Robotics:** Việc tìm quỹ đạo tối ưu về năng lượng hoặc độ mượt cho cánh tay robot liên hệ chặt chẽ với bài toán tìm đường trắc địa (geodesic) và kiểm soát độ cong.
 3.  **Vật lý lý thuyết và vũ trụ học:** Thuyết Tương đối rộng mô tả lực hấp dẫn thông qua độ cong của không-thời gian.
 4.  **Kiến trúc:** Nhiều kết cấu mái vòm nhẹ (như mái sân vận động Olympic Munich) sử dụng các mặt cực tiểu (minimal surfaces) để phân bố ứng suất hiệu quả.

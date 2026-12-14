@@ -8,11 +8,11 @@ owner: "Hình học Vi phân"
 lesson_type: optional
 ---
 
-Khi khép lại hành trình từ đường cong phẳng đến đa tạp Riemann, nhóm Lie và sáu câu chuyện trực quan của Chương 9 — từ lát pizza, đường bay Bắc Cực, màng xà phòng, lỗ đen, quả bóng có lông cho đến tranh Escher — ta nhận ra một điều kỳ diệu: **mỗi câu chuyện tưởng chừng chỉ để thưởng thức ấy đều đang là trái tim của một nhánh công nghệ mũi nhọn giai đoạn 2022–2026!**
+Khi khép lại hành trình từ đường cong phẳng đến đa tạp Riemann, nhóm Lie và sáu câu chuyện trực quan của Chương 9 — từ lát pizza, đường bay Bắc Cực, màng xà phòng, lỗ đen, quả bóng có lông cho đến tranh Escher — ta nhận ra một điều kỳ diệu: **mỗi câu chuyện tưởng chừng chỉ để thưởng thức ấy đều đang là phần chính của một nhánh công nghệ mũi nhọn giai đoạn 2022–2026!**
 
 Độ cong Gauss $$K$$ của lát pizza nay sống trong **3D Gaussian Splatting** và **Neural Jacobian Fields**; đường trắc địa mặt cầu sống trong **tối ưu hóa Riemann (Geoopt)**; mặt phẳng hyperbolic của Escher nay trở thành không gian nhúng cây phân cấp trong **mạng nơ-ron hyperbolic** (*IEEE TPAMI*, 2022); còn đường trắc địa ánh sáng quanh lỗ đen trở thành bộ mô phỏng **GRMHD** dựng ảnh **Sagittarius A\*** của Event Horizon Telescope! Bài tùy chọn kết khóa này là bản đồ tổng hợp toàn bộ các nhịp cầu đó.
 
-**Mạch bài học:** Kiến thức cần nhớ (bảng nối 6 câu chuyện Chương 9 với 6 mũi nhọn công nghệ 2022–2026) → Bức tranh tổng hợp & nhắc lại các biểu thức cốt lõi → Ví dụ tính số làm từng bước: so sánh nhúng cây nhị phân độ sâu $$D = 10$$ ($$1024$$ nút lá) trong mặt phẳng Euclid 2D vs. Đĩa Poincaré 2D → Giải thích: 3 trục lớn từ Hình học Vi phân cổ điển sang Công nghệ hiện đại → Tài liệu, Video & Bài tập tổng kết.
+**Mạch bài học:** Kiến thức cần nhớ (bảng nối 6 câu chuyện Chương 9 với 6 mũi nhọn công nghệ 2022–2026) → Bức tranh tổng hợp & nhắc lại các biểu thức chính → Ví dụ tính số làm từng bước: so sánh nhúng cây nhị phân độ sâu $$D = 10$$ ($$1024$$ nút lá) trong mặt phẳng Euclid 2D vs. Đĩa Poincaré 2D → Giải thích: 3 trục lớn từ Hình học Vi phân cổ điển sang Công nghệ hiện đại → Tài liệu, Video & Bài tập tổng kết.
 
 ---
 
@@ -51,7 +51,7 @@ Mô hình đĩa Poincaré của Escher nay không chỉ dừng ở minh họa h�
 
 ## Định nghĩa hình thức và ký hiệu
 
-Bài này không giới thiệu định nghĩa mới mà đối chiếu lại các biểu thức cốt lõi đã học xuyên suốt khóa học:
+Bài này không giới thiệu định nghĩa mới mà đối chiếu lại các biểu thức chính đã học xuyên suốt khóa học:
 
 Độ cong Gauss của miếng pizza và của bề mặt được tái tạo trong thị giác máy tính đều là cùng một đại lượng $$K$$. Đường bay vòng tròn lớn là đường trắc địa thỏa phương trình Christoffel trên mặt cầu $$S^2$$ với metric tròn chuẩn. Mặt cực tiểu thỏa điều kiện $$H=0$$ (vết của dạng cơ bản thứ hai triệt tiêu). Định lý quả bóng lông khẳng định không tồn tại nhát cắt liên tục không triệt tiêu ở mọi điểm nào thuộc $$\Gamma(TS^2)$$. Metric hyperbolic trên đĩa Poincaré,
 $$
@@ -83,7 +83,7 @@ Giả sử bạn cần nhúng một **cây phân cấp nhị phân** (như cây 
 Từ *Theorema Egregium* của Gauss (1827) đến Neural Jacobian Fields và 3D Gaussian Splatting (2022–2023): bài học lớn nhất là **đừng làm việc bằng tọa độ nhúng thô trong $$\mathbb{R}^3$$** khi bản chất bài toán nằm trên bề mặt (metric $$g$$ và độ cong $$K$$).
 
 #### Bước 2: Trục 2 — Tôn trọng "Đường trắc địa & Độ cong" (Geodesics & Curvature)
-Từ đường bay Bắc Cực, bài toán tối ưu Riemann (Geoopt, Boumal 2023) đến mạng nơ-ron hyperbolic (Peng et al., 2022) và ảnh lỗ đen (EHT 2022): chọn đúng metric $$g$$ (cầu, hyperbolic hay Lorentz) sẽ tự động sinh ra đúng đường đi ngắn nhất và đúng hình học dữ liệu.
+Từ đường bay Bắc Cực, bài toán tối ưu Riemann (Geoopt, Boumal 2023) đến mạng nơ-ron hyperbolic (Peng et al., 2022) và ảnh lỗ đen (EHT 2022): chọn metric $$g$$ (cầu, hyperbolic hay Lorentz) sẽ tự động sinh ra đúng đường đi ngắn nhất và đúng hình học dữ liệu.
 
 #### Bước 3: Trục 3 — Tôn trọng "Đối xứng & Tôpô" (Symmetry & Topology)
 Từ Định lý Quả bóng có lông, Nhóm Lie $$SE(3)$$ đến Theseus (2022) và EquiformerV2 (2023): cấy trực tiếp nhóm đối xứng vào kiến trúc và nhận diện sớm các rào cản tôpô (như gimbal lock hay điểm kỳ dị trên $$S^2$$) giúp hệ thống vừa chính xác, vừa tiết kiệm dữ liệu vượt bậc!
@@ -140,8 +140,8 @@ Chẳng hạn, khi mô phỏng một cánh tay robot cầm một miếng pizza s
 
 **Bài 3.** Định lý quả bóng lông khẳng định không tồn tại trường vector tiếp tuyến liên tục không triệt tiêu trên mặt cầu $$S^2$$, nhưng trường vector *pháp tuyến* đơn vị hướng ra ngoài lại tồn tại ở mọi điểm trên $$S^2 \subset \mathbb{R}^3$$. Hãy phân biệt hai loại trường này và giải thích vì sao atlas của $$S^2$$ vẫn cần ít nhất hai bản đồ cục bộ dù trường pháp tuyến tồn tại toàn cục trong $$\mathbb{R}^3$$.
 
-**Bài 4.** Suy ngẫm cuối khóa: nếu chỉ nắm ba khái niệm cốt lõi — *nội tại*, *đường trắc địa* và *đẳng biến* — bạn đã có thể theo dõi phần lớn các công trình giai đoạn 2022–2026 ở trên chưa? Ở những bài toán nào vẫn cần tới đầy đủ tensor độ cong Riemann?
+**Bài 4.** Suy ngẫm cuối khóa: nếu chỉ nắm ba khái niệm chính — *nội tại*, *đường trắc địa* và *đẳng biến* — bạn đã có thể theo dõi phần lớn các công trình giai đoạn 2022–2026 ở trên chưa? Ở những bài toán nào vẫn cần tới đầy đủ tensor độ cong Riemann?
 
 ---
 
-Toàn bộ nền tảng lý thuyết của khóa học vẫn giữ nguyên giá trị cốt lõi. Các bài tùy chọn đóng vai trò cầu nối sang các hướng nghiên cứu hiện đại dành cho người học sau khi đã đi trọn vẹn qua đường cong, mặt cong và đa tạp.
+Toàn bộ nền tảng lý thuyết của khóa học vẫn giữ nguyên giá trị chính. Các bài tùy chọn đóng vai trò chuyển sang các hướng nghiên cứu hiện đại dành cho người học sau khi đã đi trọn vẹn qua đường cong, mặt cong và đa tạp.

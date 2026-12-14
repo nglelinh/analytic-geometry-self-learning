@@ -12,7 +12,7 @@ Một đồ thị mạng xã hội hay một phân tử hóa học không có t�
 
 Làm sao một ý tưởng ra đời từ đo đạc bề mặt Trái Đất năm 1827 của Gauss và dòng chảy Ricci của Hamilton–Perelman lại có thể chẩn đoán đúng điểm nghẽn thông tin trong trí tuệ nhân tạo hiện đại? Bài đọc thêm này sẽ giải mã điều đó qua **độ cong Ollivier–Ricci** và các thuật toán **dòng chảy Ricci rời rạc** (SDRF, BORF).
 
-**Mạch bài học:** Tinh thần nội tại của Gauss trên không gian rời rạc → Kiến thức cần nhớ (Độ cong Ollivier–Ricci, Over-smoothing vs. Over-squashing, Dòng chảy Ricci rời rạc) → Trực giác hội tụ/phân kỳ đường trắc địa trên đồ thị → Định nghĩa hình thức $$\kappa(i, j)$$ & phương trình Ricci flow → Giải thích tự tính tay độ cong Ollivier–Ricci trên tam giác $$K_3$$ ($$\kappa = +1/2$$) và cạnh cầu nối hai sao bậc 3 ($$\kappa = -2/3$$) → Tài liệu nền tảng & ứng dụng.
+**Mạch bài học:** Tinh thần nội tại của Gauss trên không gian rời rạc → Kiến thức cần nhớ (Độ cong Ollivier–Ricci, Over-smoothing vs. Over-squashing, Dòng chảy Ricci rời rạc) → Trực giác hội tụ/phân kỳ đường trắc địa trên đồ thị → Định nghĩa hình thức $$\kappa(i, j)$$ & phương trình Ricci flow → Giải thích tự tính tay độ cong Ollivier–Ricci trên tam giác $$K_3$$ ($$\kappa = +1/2$$) và cạnh liên kết hai sao bậc 3 ($$\kappa = -2/3$$) → Tài liệu nền tảng & ứng dụng.
 
 ## Kiến thức cần nhớ: Hình học nội tại bước vào học sâu đồ thị như thế nào?
 
@@ -36,7 +36,7 @@ Làm sao một ý tưởng ra đời từ đo đạc bề mặt Trái Đất nă
 
 ## Tổng quan
 
-Theorema Egregium khẳng định độ cong Gauss $$K$$ có thể xác định hoàn toàn từ các phép đo *nội tại* trên bề mặt mà không cần biết đến không gian bao ngoài; còn đường trắc địa là những đường "thẳng nhất" theo góc nhìn nội tại ấy. Bài đọc thêm này giữ nguyên nền tảng lý thuyết đó và giới thiệu cách lĩnh vực học biểu diễn trên đồ thị (2022–2023) vận dụng các khái niệm độ cong nội tại để phân tích hiện tượng *nghẽn thông tin* trong mạng nơ-ron đồ thị (GNN).
+Theorema Egregium khẳng định độ cong Gauss $$K$$ có thể xác định hoàn toàn từ các phép đo *nội tại* trên bề mặt mà không cần biết đến không gian bao ngoài; còn đường trắc địa là những đường "thẳng nhất" theo cách nhìn nội tại ấy. Bài đọc thêm này giữ nguyên nền tảng lý thuyết đó và giới thiệu cách lĩnh vực học biểu diễn trên đồ thị (2022–2023) vận dụng các khái niệm độ cong nội tại để phân tích hiện tượng *nghẽn thông tin* trong mạng nơ-ron đồ thị (GNN).
 
 Topping, Di Giovanni, Chamberlain, Dong và Bronstein (ICLR 2022, honorable mention) chứng minh rằng các cạnh có độ cong tổ hợp âm — một phiên bản rời rạc liên hệ chặt chẽ với độ cong Ollivier–Ricci — chính là vị trí xảy ra hiện tượng *nén thông tin quá mức* (over-squashing) khi mạng nơ-ron đồ thị truyền tin từ các nút ở xa. Nhóm tác giả đề xuất thuật toán dòng chảy Ricci rời rạc ngẫu nhiên (SDRF) để nối lại cạnh đồ thị nhằm giảm nút thắt. Tiếp theo đó, Nguyen, Nong, Nguyen, Ho, Osher và Nguyen (ICML 2023) sử dụng độ cong Ollivier–Ricci để phân tích thống nhất cả hai hiện tượng làm mượt quá mức (over-smoothing, gắn với độ cong dương) lẫn nén quá mức (over-squashing, gắn với độ cong âm), đồng thời đề xuất thuật toán Batch Ollivier–Ricci Flow (BORF).
 
@@ -97,7 +97,7 @@ Xét đồ thị cây gồm cạnh cầu $$(A, B)$$, trong đó $$A$$ nối thê
 | Cấu trúc cạnh $$(A, B)$$ | Khoảng cách $$W_1(\mu_A, \mu_B)$$ | Độ cong $$\kappa(A, B)$$ | Hành vi truyền tin trong GNN |
 | :--- | :--- | :--- | :--- |
 | Tam giác $$K_3$$ (chung láng giềng) | $$\frac{1}{2}$$ | $$+\frac{1}{2} > 0$$ | Hòa trộn nhanh — nguy cơ **over-smoothing** |
-| Cạnh cầu nối hai cây bậc 3 | $$\frac{5}{3}$$ | $$-\frac{2}{3} < 0$$ | Cổ chai hẹp — nguy cơ **over-squashing** |
+| Cạnh liên kết hai cây bậc 3 | $$\frac{5}{3}$$ | $$-\frac{2}{3} < 0$$ | Cổ chai hẹp — nguy cơ **over-squashing** |
 
 Chỉ cần thêm một cạnh tắt nối $$a_2$$ với $$b_2$$ (đúng thao tác của SDRF/BORF!), quãng đường $$d(a_2, b_2)$$ tụt từ $$3$$ xuống $$1$$, đẩy $$\kappa(A, B)$$ tăng vọt và giải phóng ngay nút thắt thông tin.
 
@@ -138,4 +138,4 @@ Trong học máy, độ cong đồ thị đóng vai trò công cụ chẩn đoá
 
 ---
 
-Các kết quả cốt lõi về đường trắc địa và Theorema Egregium là nền tảng cố định. Chương 5 sẽ chuyển sang ngôn ngữ dạng vi phân; bài tùy chọn của chương đó giới thiệu đại số Clifford và các mạng nơ-ron đẳng biến.
+Các kết quả chính về đường trắc địa và Theorema Egregium là nền tảng cố định. Chương 5 sẽ chuyển sang ngôn ngữ dạng vi phân; bài tùy chọn của chương đó giới thiệu đại số Clifford và các mạng nơ-ron đẳng biến.

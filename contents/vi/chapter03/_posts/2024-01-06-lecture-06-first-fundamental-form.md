@@ -11,7 +11,7 @@ owner: "Hình học Vi phân"
 
 Mở bất kỳ bản đồ thế giới Mercator nào, bạn sẽ thấy đảo Greenland trông đồ sộ chẳng kém gì cả lục địa châu Phi — dù ngoài thực tế châu Phi rộng gấp **14 lần** Greenland! Chuyện đó xảy ra vì phép chiếu từ mặt cầu lên trang giấy phẳng làm **tỷ lệ co giãn thay đổi theo từng vị trí**: $$1\,\text{cm}$$ trên bản đồ ở xích đạo dài hơn gấp nhiều lần $$1\,\text{cm}$$ trên bản đồ ở gần cực Bắc.
 
-Câu hỏi cốt lõi của người vẽ bản đồ — và của con kiến sống trên bề mặt cong — là: **khi ta nhích một bước nhỏ $$(du, dv)$$ trên bản đồ phẳng, quãng đường thực tế $$ds$$ ngoài bề mặt dài bao nhiêu?** Công cụ toán học trả lời trọn vẹn câu hỏi đó, đồng thời đo luôn cả **góc** và **diện tích**, chính là **Dạng Cơ bản Thứ nhất (First Fundamental Form)** — hay trong ngôn ngữ hiện đại là **tensor metric $$g_{ij}$$**.
+Câu hỏi phần chính của người vẽ bản đồ — và của con kiến sống trên bề mặt cong — là: **khi ta nhích một bước nhỏ $$(du, dv)$$ trên bản đồ phẳng, quãng đường thực tế $$ds$$ ngoài bề mặt dài bao nhiêu?** Công cụ toán học trả lời trọn vẹn câu hỏi đó, đồng thời đo luôn cả **góc** và **diện tích**, chính là **Dạng Cơ bản Thứ nhất (First Fundamental Form)** — hay trong ngôn ngữ hiện đại là **tensor metric $$g_{ij}$$**.
 
 **Mạch bài học:** Kiến thức cần nhớ (tensor metric $$g_{ij}$$, định lý Pythagoras trên mặt cong, hình học nội tại & đẳng cự) → Dạng cơ bản thứ nhất $$I = E\,du^2 + 2F\,du\,dv + G\,dv^2$$ → Ví dụ tọa độ cực → Giải thích: tự tay tính $$E, F, G$$ và tích phân diện tích $$4\pi R^2$$ cho mặt cầu bán kính $$R$$ → Diện tích, góc, hình học nội tại và Bài tập.
 
@@ -19,7 +19,7 @@ Câu hỏi cốt lõi của người vẽ bản đồ — và của con kiến s
 
 ## Kiến thức cần nhớ: Dạng Cơ bản Thứ nhất và Tensor Metric là gì?
 
-Để người tốt nghiệp đại học thấy ngay cầu nối giữa Đại số Tuyến tính (Bài 0.1) với Hình học Riemann hiện đại, hãy nắm ba trụ cột của bài học:
+Để người tốt nghiệp đại học thấy ngay liên kết giữa Đại số Tuyến tính (Bài 0.1) với Hình học Riemann hiện đại, hãy nắm ba phần chính của bài học:
 
 ### 1. Tensor Metric ($$g_{ij}$$) — Tích vô hướng biến đổi theo từng điểm
 Nhắc lại Bài 0.1: trên mỗi mặt phẳng tiếp tuyến $$T_P S$$, tích vô hướng Euclid của không gian $$\mathbb{R}^3$$ cảm sinh một tích vô hướng 2 chiều, biểu diễn trong cơ sở $$\{\mathbf{r}_u, \mathbf{r}_v\}$$ bởi ma trận đối xứng xác định dương $$2 \times 2$$:
@@ -35,7 +35,7 @@ Chỉ cần biết đúng 3 hàm $$E(u,v), F(u,v), G(u,v)$$, bạn lập tức t
 - **Diện tích miền:** $$A = \iint \sqrt{EG - F^2}\,du\,dv = \iint \sqrt{\det g}\,du\,dv$$.
 
 ### 3. Hình học Nội tại (Intrinsic Geometry) và Phép Đẳng cự
-Mọi đại lượng tính được *chỉ từ $$E, F, G$$* thuộc về **hình học nội tại** — những gì con kiến tự đo được bằng thước dây mà không cần nhìn ra chiều thứ ba. Hai bề mặt có cùng dạng cơ bản thứ nhất (như tờ giấy phẳng và ống trụ cuộn lại) là **đẳng cự cục bộ** và hoàn toàn không phân biệt được dưới góc nhìn nội tại!
+Mọi đại lượng tính được *chỉ từ $$E, F, G$$* thuộc về **hình học nội tại** — những gì con kiến tự đo được bằng thước dây mà không cần nhìn ra chiều thứ ba. Hai bề mặt có cùng dạng cơ bản thứ nhất (như tờ giấy phẳng và ống trụ cuộn lại) là **đẳng cự cục bộ** và hoàn toàn không phân biệt được dưới cách nhìn nội tại!
 
 ---
 
@@ -130,7 +130,7 @@ Nếu $$F=0$$ tại mọi điểm, hai họ đường tọa độ luôn vuông g
 
 ## 4. Bản chất của Hình học Nội tại
 
-Điểm cốt lõi cần nắm là **bộ ba hàm $$E, F, G$$ chứa toàn bộ thông tin nội tại mà con kiến có thể đo được trên bề mặt**, mà không cần biết bề mặt được nhúng trong không gian 3 chiều ra sao:
+Điểm chính cần nắm là **bộ ba hàm $$E, F, G$$ chứa toàn bộ thông tin nội tại mà con kiến có thể đo được trên bề mặt**, mà không cần biết bề mặt được nhúng trong không gian 3 chiều ra sao:
 - Nếu đo được $$E=1, F=0, G=1$$ ở mọi điểm, bề mặt có hình học nội tại phẳng (như mặt phẳng hoặc mặt trụ cuộn từ tờ giấy).
 - Nếu đo được $$E=1, F=0, G=\sin^2 u$$, bề mặt có hình học nội tại giống mặt cầu đơn vị.
 

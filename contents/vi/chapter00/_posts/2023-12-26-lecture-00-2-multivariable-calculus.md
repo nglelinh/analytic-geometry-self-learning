@@ -23,7 +23,7 @@ Chính tư tưởng "biến cái cong cục bộ thành ma trận tuyến tính"
 
 ## Kiến thức cần nhớ: Giải tích Đa biến cung cấp gì cho Hình học Vi phân?
 
-Trước khi bước vào các công thức đạo hàm nhiều biến, hãy nhìn ba trụ cột mà giải tích đa biến đóng góp trực tiếp cho hình học vi phân:
+Trước khi bước vào các công thức đạo hàm nhiều biến, hãy nhìn ba phần chính mà giải tích đa biến đóng góp trực tiếp cho hình học vi phân:
 
 ### 1. Ma trận Jacobian ($$DF_p$$) — Đạo hàm như một ánh xạ tuyến tính
 Với ánh xạ nhiều biến $$F: \mathbb{R}^n \to \mathbb{R}^m$$, đạo hàm tại điểm $$p$$ không còn là một con số mà là một **ánh xạ tuyến tính** giữa hai không gian tiếp tuyến (biểu diễn bởi ma trận Jacobian cỡ $$m \times n$$). Định thức $$\det(J)$$ (khi $$m = n$$) đo **hệ số co giãn thể tích** cục bộ — nền tảng của phép đổi biến tích phân và ánh xạ giữa các đa tạp.
@@ -120,7 +120,7 @@ Tính đạo hàm riêng $$\frac{\partial F}{\partial y} = 2y$$:
 
 ## 3. Hai Định lý Nền tảng của Giải tích
 
-Đây là hai kết quả cốt lõi thường dùng để chứng minh các tính chất hình học cục bộ.
+Đây là hai kết quả chính thường dùng để chứng minh các tính chất hình học cục bộ.
 
 ### 3.1. Định lý Hàm Ngược (Inverse Function Theorem)
 **Câu hỏi:** Khi nào một ánh xạ khả vi liên tục $$F$$ có thể đảo ngược (tồn tại hàm ngược $$F^{-1}$$) quanh một điểm?

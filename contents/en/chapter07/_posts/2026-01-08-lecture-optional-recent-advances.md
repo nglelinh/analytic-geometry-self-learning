@@ -12,7 +12,7 @@ Every deep learning engineer writes `optimizer = Adam(params)` without a second 
 
 ## Key ideas: Riemannian Optimization and Discrete Ricci Curvature
 
-Three pillars of Chapter 07 power both optimization on curved parameter spaces and modern graph neural networks:
+Three main parts of Chapter 07 power both optimization on curved parameter spaces and modern graph neural networks:
 
 1. **Riemannian Metric $$g$$ & Riemannian Gradient:** On $$(M, g)$$, the differential $$df$$ is a covector, not a tangent vector. Raising its index via the inverse metric gives the **Riemannian gradient** $$\operatorname{grad} f = g^{-1} df$$ (on embedded submanifolds like $$S^n$$, simply the orthogonal projection of the ambient Euclidean gradient onto $$T_x M$$).
 2. **Retractions & Vector Transport (`RiemannianAdam`):** Moving along a tangent vector $$v \in T_x M$$ via the exact exponential map $$\exp_x(v)$$ follows a geodesic, which can be expensive. A **retraction** $$R_x(v)$$ agrees with $$\exp_x(v)$$ to first order while running far faster (such as normalizing $$(x+v)/\|x+v\|$$ on $$S^n$$). Momentum optimizers like `RiemannianAdam` also transport past momentum vectors from $$T_{x_{t-1}}M$$ into $$T_{x_t}M$$.

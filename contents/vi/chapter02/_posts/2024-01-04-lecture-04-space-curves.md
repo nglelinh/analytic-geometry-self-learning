@@ -19,14 +19,14 @@ Nhưng bài học này còn dẫn tới một kết quả quan trọng hơn: **H
 
 ## Kiến thức cần nhớ: Hình học Toàn cục của Đường cong và Lý thuyết Nút thắt là gì?
 
-Trước khi đi vào các định lý nổi tiếng của Fenchel và Fáry–Milnor, hãy nhìn ba trụ cột kết nối Chương 1 (cục bộ) với Chương 2 (toàn cục):
+Trước khi đi vào các định lý nổi tiếng của Fenchel và Fáry–Milnor, hãy nhìn ba phần chính kết nối Chương 1 (cục bộ) với Chương 2 (toàn cục):
 
 ### 1. Địa phương (Local) vs. Toàn cục (Global) trong Hình học Vi phân
 - **Hình học địa phương** hỏi điều gì xảy ra tại *một điểm* (tiếp tuyến $$\mathbf{T}$$, độ cong $$\kappa(s)$$, độ xoắn $$\tau(s)$$).
 - **Hình học toàn cục** hỏi điều gì xảy ra khi ghép tất cả các điểm lại thành một vòng khép kín: tổng độ cong $$\int_0^L \kappa(s)\,ds$$ bị chặn dưới bởi những hằng số tô-pô sắc nét như $$2\pi$$ hay $$4\pi$$!
 
 ### 2. Lý thuyết Nút thắt (Knot Theory)
-Một **nút thắt** là một đường tròn $$S^1$$ được nhúng trơn vào $$\mathbb{R}^3$$. Hai nút thắt là tương đương nếu có thể biến dạng liên tục trong không gian mà không cắt dây. Nút đơn giản nhất không tháo ra thành vòng tròn được là **nút ba lá (trefoil knot)**. Định lý Fáry–Milnor chứng minh một cầu nối kinh ngạc: chỉ cần biết tổng độ cong $$\le 4\pi$$, ta chắc chắn sợi dây **không bị thắt nút**!
+Một **nút thắt** là một đường tròn $$S^1$$ được nhúng trơn vào $$\mathbb{R}^3$$. Hai nút thắt là tương đương nếu có thể biến dạng liên tục trong không gian mà không cắt dây. Nút đơn giản nhất không tháo ra thành vòng tròn được là **nút ba lá (trefoil knot)**. Định lý Fáry–Milnor chứng minh một liên kết kinh ngạc: chỉ cần biết tổng độ cong $$\le 4\pi$$, ta chắc chắn sợi dây **không bị thắt nút**!
 
 ### 3. Đường cong như giao tuyến của hai bề mặt
 Trong kỹ thuật cơ khí và kiến trúc, nhiều đường cong không gian sinh ra từ giao tuyến của hai mặt (như đường hàn ống giao nhau, hay **đường cong Viviani** là giao tuyến mặt cầu và mặt trụ). Đây cũng là bước đệm tự nhiên đưa ta từ thế giới 1 chiều sang lý thuyết **Bề mặt 2 chiều** ở Bài 5.

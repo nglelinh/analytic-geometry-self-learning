@@ -20,7 +20,7 @@ Between 2022 and 2026, frameworks like **Geometric Fabrics** (Van Wyk, Ratliff, 
 
 ## Key ideas: From Space Curves to Robot Motion Policies
 
-How does pure curve geometry translate into motors, torques, and obstacle avoidance? Three pillars connect them.
+How does pure curve geometry translate into motors, torques, and obstacle avoidance? Three main parts connect them.
 
 ### 1. Differential Geometry of Space Curves: Moving Frames & Shape Rigidity
 **What is it?** Every regular arc-length curve $$\gamma(s) \subset \mathbb{R}^3$$ carries an intrinsic moving coordinate system: the **unit tangent** $$\mathbf{T} = \gamma'(s)$$, **principal normal** $$\mathbf{N} = \mathbf{T}'(s)/\kappa(s)$$, and **binormal** $$\mathbf{B} = \mathbf{T}\times \mathbf{N}$$.

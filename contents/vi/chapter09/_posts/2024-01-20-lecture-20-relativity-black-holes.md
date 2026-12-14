@@ -9,9 +9,9 @@ owner: "Hình học Vi phân"
 
 ## 1. Thí nghiệm tư duy của Einstein
 
-Năm 1907, khi làm việc tại văn phòng sáng chế ở Bern (Thụy Sĩ), Albert Einstein nảy ra một nhận xét quan trọng: *"Nếu một người rơi tự do từ trên mái nhà xuống, anh ta sẽ không cảm thấy trọng lượng của chính mình."* Sau này, ông gọi đó là "ý tưởng hạnh phúc nhất đời tôi", vì nó đặt nền móng cho nguyên lý tương đương và mở đường để giải thích bản chất hình học của trường hấp dẫn.
+Năm 1907, khi làm việc tại văn phòng sáng chế ở Bern (Thụy Sĩ), Albert Einstein nảy ra một nhận xét quan trọng: *"Nếu một người rơi tự do từ trên mái nhà xuống, anh ta sẽ không cảm thấy trọng lượng của chính mình."* Sau này, ông gọi đó là "ý tưởng hạnh phúc nhất đời tôi", vì nó làm cơ sở cho nguyên lý tương đương và mở đường để giải thích bản chất hình học của trường hấp dẫn.
 
-Trong bài giảng này, chúng ta đi từ thí nghiệm tư duy đó đến các hiện tượng như lỗ đen và sự giãn nở thời gian do hấp dẫn, qua lăng kính trực quan của hình học vi phân.
+Trong bài giảng này, chúng ta đi từ thí nghiệm tư duy đó đến các hiện tượng như lỗ đen và sự giãn nở thời gian do hấp dẫn, theo cách nhìn trực quan của hình học vi phân.
 
 *Nếu bạn muốn tìm hiểu phần toán học chi tiết, hãy đọc [Bài giảng 13: Độ cong Riemann]({{ '/contents/vi/chapter07/lecture-13-riemann-curvature/' | absolute_url }}) và [Bài giảng 16: Hình học Không-Thời gian]({{ '/contents/vi/chapter08/lecture-16-spacetime-geometry/' | absolute_url }}).*
 
@@ -19,7 +19,7 @@ Trong bài giảng này, chúng ta đi từ thí nghiệm tư duy đó đến c�
 
 ---
 
-## Kiến thức cần nhớ: Hình học của Hấp dẫn và Lỗ đen dựa trên những trụ cột nào?
+## Kiến thức cần nhớ: Hình học của Hấp dẫn và Lỗ đen dựa trên những phần chính nào?
 
 ### 1. Nguyên lý tương đương — xóa bỏ "lực hút" bằng đường trắc địa
 Nếu đứng trong một chiếc thang máy kín đang rơi tự do, bạn lơ lửng y hệt như đang ở ngoài vũ trụ không trọng lực. Einstein đẩy nhận xét đó thành tiên đề hình học: **hấp dẫn không phải lực kéo từ xa, mà là hình học cong của không-thời gian 4 chiều**, còn chuyển động rơi tự do chỉ đơn giản là đi dọc **đường trắc địa**!

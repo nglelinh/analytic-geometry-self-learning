@@ -15,7 +15,7 @@ Bạn có bao giờ để ý cách hầu như ai cũng ăn một lát bánh pizz
 
 ## Kiến thức cần nhớ: Hình học ngoại tại của bề mặt nghiên cứu điều gì?
 
-Với đường cong 1 chiều, tại mỗi điểm chỉ có đúng một hướng để đi nên chỉ cần một con số độ cong $$\kappa$$. Nhưng trên một bề mặt 2 chiều, tại mỗi điểm có vô số hướng xuất phát trên mặt phẳng tiếp tuyến $$T_pS$$ — và bề mặt có thể uốn cong rất khác nhau theo từng hướng. Ba trụ cột sau đây định hình toàn bộ bức tranh của bài học:
+Với đường cong 1 chiều, tại mỗi điểm chỉ có đúng một hướng để đi nên chỉ cần một con số độ cong $$\kappa$$. Nhưng trên một bề mặt 2 chiều, tại mỗi điểm có vô số hướng xuất phát trên mặt phẳng tiếp tuyến $$T_pS$$ — và bề mặt có thể uốn cong rất khác nhau theo từng hướng. Ba phần chính sau đây định hình toàn bộ bức tranh của bài học:
 
 ### 1. Toán tử hình dáng (Shape Operator / Weingarten Map)
 - **Là gì:** Một toán tử tuyến tính đối xứng $$S_p: T_pS \to T_pS$$ đo tốc độ nghiêng của trường vector pháp tuyến đơn vị $$\mathbf{n}$$ khi ta nhích một bước nhỏ theo hướng tiếp tuyến $$\mathbf{v}$$.

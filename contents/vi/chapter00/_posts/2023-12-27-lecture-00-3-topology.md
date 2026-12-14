@@ -19,7 +19,7 @@ Có một câu nói đùa kinh điển trong toán học: *"Nhà tô-pô học k
 
 ## Kiến thức cần nhớ: Tô-pô Đại cương là gì và đóng vai trò gì trong Hình học Vi phân?
 
-Với sinh viên đại học đã quen định nghĩa giới hạn $$\epsilon - \delta$$ trong giải tích, tô-pô mở rộng tư duy qua **ba trụ cột lớn**:
+Với sinh viên đại học đã quen định nghĩa giới hạn $$\epsilon - \delta$$ trong giải tích, tô-pô mở rộng tư duy qua **ba phần chính lớn**:
 
 ### 1. Tập mở và Liên tục không cần thước đo
 Trong giải tích, ta nói hai điểm "gần nhau" bằng khoảng cách $$\vert x - y\vert < \delta$$. Tô-pô trừu tượng hóa khái niệm "gần" bằng **họ các tập mở**, cho phép định nghĩa ánh xạ liên tục (*nghịch ảnh tập mở là tập mở*) trên những không gian không hề có khoảng cách sẵn, hoặc trước khi ta chọn một metric Riemann cụ thể.

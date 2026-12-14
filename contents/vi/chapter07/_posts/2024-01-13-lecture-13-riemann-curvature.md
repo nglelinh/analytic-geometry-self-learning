@@ -137,7 +137,7 @@ Từ tensor Riemann, ta thu được các đại lượng độ cong gọn hơn 
 
 ### Độ cong Mặt cắt (Sectional Curvature)
 
-Nếu $$K(p, \sigma)$$ là độ cong Gauss của mặt hai chiều sinh bởi các đường trắc địa tiếp xúc với mặt phẳng $$\sigma \subset T_pM$$ tại điểm $$p$$, thì tập hợp các giá trị $$K(p, \sigma)$$ trên mọi mặt phẳng $$\sigma$$ xác định hoàn toàn tensor Riemann. Đây là cầu nối trực tiếp giữa độ cong Gauss cổ điển trên mặt cong và tensor độ cong Riemann trong không gian nhiều chiều.
+Nếu $$K(p, \sigma)$$ là độ cong Gauss của mặt hai chiều sinh bởi các đường trắc địa tiếp xúc với mặt phẳng $$\sigma \subset T_pM$$ tại điểm $$p$$, thì tập hợp các giá trị $$K(p, \sigma)$$ trên mọi mặt phẳng $$\sigma$$ xác định hoàn toàn tensor Riemann. Đây là liên kết trực tiếp giữa độ cong Gauss cổ điển trên mặt cong và tensor độ cong Riemann trong không gian nhiều chiều.
 
 ---
 

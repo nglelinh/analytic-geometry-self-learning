@@ -31,7 +31,7 @@ Trên đa tạp trơn, độ cong Ricci dương làm hai chùm đường trắc 
 
 ## Tổng quan
 
-Đa tạp Riemann $$(M,g)$$ là nơi hội tụ các khái niệm cốt lõi của khóa học: độ dài, đường trắc địa, liên kết Levi-Civita, tensor độ cong Riemann, tensor Ricci và độ cong vô hướng. Định lý Hopf–Rinow kết nối tính đầy đủ metric với tính đầy đủ trắc địa. Bài tùy chọn này không chứng minh lại các định lý đó, mà giới thiệu hai hướng ứng dụng nổi bật: tối ưu hóa trên $$(M,g)$$ — câu hỏi "thuật toán Adam hoạt động thế nào khi tham số không nằm trong $$\mathbb{R}^n$$" — và độ cong Ricci rời rạc trên đồ thị (đã nhắc ở Chương 4, nay đặt trong ngôn ngữ tensor Ricci của chương này).
+Đa tạp Riemann $$(M,g)$$ là nơi hội tụ các khái niệm phần chính của khóa học: độ dài, đường trắc địa, liên kết Levi-Civita, tensor độ cong Riemann, tensor Ricci và độ cong vô hướng. Định lý Hopf–Rinow kết nối tính đầy đủ metric với tính đầy đủ trắc địa. Bài tùy chọn này không chứng minh lại các định lý đó, mà giới thiệu hai hướng ứng dụng nổi bật: tối ưu hóa trên $$(M,g)$$ — câu hỏi "thuật toán Adam hoạt động thế nào khi tham số không nằm trong $$\mathbb{R}^n$$" — và độ cong Ricci rời rạc trên đồ thị (đã nhắc ở Chương 4, nay đặt trong ngôn ngữ tensor Ricci của chương này).
 
 Năm 2023, Nicolas Boumal xuất bản *An Introduction to Optimization on Smooth Manifolds* (Cambridge University Press), một giáo trình hiện đại đặt phép co rút (retraction), gradient Riemann, phương pháp Newton và vùng tin cậy (trust-region) làm trọng tâm. Thư viện *Geoopt* (Kochurov, Karimov, Kozlukov, 2020) tiếp tục được nhiều công trình giai đoạn 2022–2026 sử dụng trong PyTorch cho thuật toán `RiemannianAdam`, vốn bắt nguồn từ bài báo của Bécigneul & Ganea (ICLR 2019). Hướng nghiên cứu này cùng sách của Boumal định hình cách huấn luyện mạng nơ-ron hyperbolic, mạng trên đa tạp Stiefel $$St(p,n)$$ và trên không gian ma trận đối xứng xác định dương (SPD). Song song đó, Nguyen và cộng sự (ICML 2023) cho thấy độ cong Ricci trên đồ thị giải thích trực tiếp hai hiện tượng kinh điển của mạng nơ-ron đồ thị (GNN).
 
@@ -86,7 +86,7 @@ Cả hai đều hạ độ cao $$x_3$$ xuống phía Nam Cực và nằm gọn t
 
 ---
 
-### Giải thích: Ba trụ cột của Tối ưu hóa Riemann và Độ cong Đồ thị
+### Giải thích: Ba phần chính của Tối ưu hóa Riemann và Độ cong Đồ thị
 
 #### Bước 1: Tại sao `RiemannianAdam` cần đến "Vận chuyển song song" từ Bài 12?
 Adam thông thường cộng trung bình động mô-men $$m_t = \beta_1 m_{t-1} + (1-\beta_1) g_t$$. Trên đa tạp cong, $$m_{t-1}$$ sống trong $$T_{x_{t-1}} M$$ còn $$g_t$$ sống trong $$T_{x_t} M$$ — hai không gian tiếp tuyến khác nhau nên không thể cộng trực tiếp! `RiemannianAdam` phải áp dụng phép **vận chuyển vector** $$\mathcal{T}_{x_{t-1} \to x_t}(m_{t-1})$$ (vận chuyển song song hoặc phép chiếu) đưa $$m_{t-1}$$ về $$T_{x_t} M$$ trước khi cộng!
@@ -95,9 +95,9 @@ Adam thông thường cộng trung bình động mô-men $$m_t = \beta_1 m_{t-1}
 Cuốn sách của Nicolas Boumal hệ thống hóa điều kiện hội tụ của Gradient Descent, Trust-Region và Newton bậc hai trên đa tạp chỉ bằng bốn nguyên liệu: điểm $$x$$, không gian tiếp tuyến $$T_x M$$, metric $$g_x$$ và retraction $$R_x$$. Nhờ kiến trúc mô-đun đó, **Geoopt** cho phép lập trình viên PyTorch khai báo tham số trên `PoincareBall`, `Sphere`, hay `SymmetricPositiveDefinite` và huấn luyện mượt như tensor thường!
 
 #### Bước 3: Độ cong Ollivier–Ricci chẩn đoán hai căn bệnh của GNN (Nguyen et al., ICML 2023)
-Trên một cụm dày đặc (clique), láng giềng của hai đỉnh kề nhau trùng lặp gần hết $$\implies$$ độ cong Ollivier–Ricci **dương lớn** $$\implies$$ truyền tin nhiều lớp khiến mọi nút giống hệt nhau (**over-smoothing**). Ngược lại, trên một cạnh "cầu nối" mảnh giữa hai cộng đồng tách biệt, hai đám mây láng giềng cách xa nhau $$\implies$$ độ cong **âm lớn** $$\implies$$ thông tin từ hàng triệu nút phải chui qua đúng 1 cạnh (**over-squashing**)!
+Trên một cụm dày đặc (clique), láng giềng của hai đỉnh kề nhau trùng lặp gần hết $$\implies$$ độ cong Ollivier–Ricci **dương lớn** $$\implies$$ truyền tin nhiều lớp khiến mọi nút giống hệt nhau (**over-smoothing**). Ngược lại, trên một cạnh "liên kết" mảnh giữa hai cộng đồng tách biệt, hai đám mây láng giềng cách xa nhau $$\implies$$ độ cong **âm lớn** $$\implies$$ thông tin từ hàng triệu nút phải chui qua đúng 1 cạnh (**over-squashing**)!
 
-Tóm tắt cầu nối hình học Riemann – học sâu hiện đại:
+Tóm tắt liên kết hình học Riemann – học sâu hiện đại:
 
 $$
 (M, g, \nabla, \mathrm{Ric})

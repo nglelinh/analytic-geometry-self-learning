@@ -98,7 +98,7 @@ Mặc dù ảnh trong $$\mathbb{R}^3$$ đã cong tròn, hai cột của $$J$$ v�
 
 2. **Aigerman, N., Gupta, K., Kim, V. G., Chaudhuri, S., Saito, J., & Groueix, T. (2022).** *Neural Jacobian Fields: Learning Intrinsic Mappings of Arbitrary Meshes*. ACM Trans. Graph. (SIGGRAPH). doi:10.1145/3528223.3530141.
 
-3. **Crane, K.** *Discrete Differential Geometry: An Applied Introduction*. Tài liệu hiện đại về độ cong $$K, H$$ rời rạc, là cầu nối trực tiếp giữa lý thuyết vi phân và cài đặt trên máy tính.
+3. **Crane, K.** *Discrete Differential Geometry: An Applied Introduction*. Tài liệu hiện đại về độ cong $$K, H$$ rời rạc, là liên kết trực tiếp giữa lý thuyết vi phân và cài đặt trên máy tính.
 
 4. **Pressley, A.** *Elementary Differential Geometry*. Tài liệu ôn tập trực quan về ý nghĩa hình học của $$K$$ và $$H$$ trước khi chuyển sang hình học lưới.
 

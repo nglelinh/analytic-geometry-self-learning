@@ -12,7 +12,7 @@ Try commanding a robotic arm to rotate its wrist by interpolating three Euler an
 
 ## Key ideas: Lie Groups, Exponential Maps, and Lorentzian Spacetime
 
-Three pillars link Chapter 08's abstract group-manifold theory directly to 2022–2026 robotics, chemistry, and astrophysics:
+Three main parts link Chapter 08's abstract group-manifold theory directly to 2022–2026 robotics, chemistry, and astrophysics:
 
 1. **Matrix Lie Groups ($$SO(3), SE(3)$$) as Configuration Spaces:** A rigid 3D rotation is a matrix $$R \in SO(3)$$ ($$R^\top R = I, \det R = 1$$); a full rigid pose (rotation plus translation) is an element $$(R, p) \in SE(3)$$. Because rigid motions do *not* commute, pose optimization must compose group elements rather than adding 6D vectors naively.
 2. **Lie Algebras & the Exponential Map ($$\exp: \mathfrak{g} \to G$$):** The tangent space at the identity—$$\mathfrak{so}(3)$$ (skew-symmetric angular velocities) or $$\mathfrak{se}(3)$$ (twists/screws)—is a flat vector space where gradient updates and Gauss–Newton steps live cleanly; the exponential map $$\exp$$ wraps those infinitesimal velocities onto exact, gimbal-lock-free finite motions!

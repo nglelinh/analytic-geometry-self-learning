@@ -33,7 +33,7 @@ $$
 $$
 hãy để ý ma trận $$3 \times 3$$ ở giữa **phản đối xứng** ($$A^T = -A$$)! Đó không phải ngẫu nhiên: vì khung $$\{\mathbf{T}, \mathbf{N}, \mathbf{B}\}$$ luôn là ma trận trực giao $$Q(s) \in \mathrm{SO}(3)$$ ($$Q Q^T = I$$), lấy đạo hàm hai vế lập tức cho $$Q' Q^T + Q (Q')^T = 0 \implies A = Q' Q^T$$ bắt buộc phản đối xứng — tức là thuộc về **đại số Lie $$\mathfrak{so}(3)$$** của các vận tốc góc quay!
 
-### 3. Định lý Cơ bản — Cầu nối với Phương trình Vi phân (Bài 0.4)
+### 3. Định lý Cơ bản — Liên kết với Phương trình Vi phân (Bài 0.4)
 Vì hệ Frenet–Serret là một hệ ODE tuyến tính cấp 1 đối với $$\{\mathbf{T}, \mathbf{N}, \mathbf{B}\}$$, Định lý Tồn tại và Duy nhất Picard–Lindelöf (Bài 0.4) bảo đảm rằng cho trước $$\kappa(s) > 0, \tau(s)$$ cùng vị trí và hướng xuất phát ban đầu, tồn tại **duy nhất** một đường cong không gian khớp với cặp $$(\kappa, \tau)$$ đó!
 
 ---

@@ -23,7 +23,7 @@ Giải tích vector cổ điển (với tích có hướng $$\mathbf{u} \times \
 ### 2. Đại số ngoài (Exterior Algebra) — hình học của thể tích có hướng
 Tại mỗi điểm $$p$$ trên đa tạp $$M$$, một **$$k$$-form** là một hàm đa tuyến tính **phản đối xứng** nhận vào $$k$$ vector tiếp tuyến và trả về một số thực: thể tích $$k$$-chiều có dấu của hình hộp căng bởi $$k$$ vector đó. Chính tính phản đối xứng ($$dx \wedge dy = -dy \wedge dx$$) tự động ghi nhớ **định hướng** (mặt trên/mặt dưới, chiều kim đồng hồ/ngược chiều kim đồng hồ) và tự động sinh ra định thức Jacobi khi đổi biến tích phân!
 
-### 3. Đạo hàm ngoài $$d$$ và Đối đồng điều de Rham — cầu nối giải tích với tôpô
+### 3. Đạo hàm ngoài $$d$$ và Đối đồng điều de Rham — liên kết giải tích với tôpô
 Toán tử duy nhất $$d$$ biến $$k$$-form thành $$(k+1)$$-form và luôn thỏa mãn $$d^2 = 0$$. Mọi dạng khớp ($$\omega = d\eta$$) đều đóng ($$d\omega = 0$$), nhưng điều ngược lại có thể sai nếu không gian có "lỗ thủng"! Mức độ sai khác giữa dạng đóng và dạng khớp chính là **đối đồng điều de Rham** $$H^k_{\mathrm{dR}}(M)$$ — dùng đạo hàm để đếm số lỗ thủng tôpô của đa tạp.
 
 ---
@@ -32,7 +32,7 @@ Toán tử duy nhất $$d$$ biến $$k$$-form thành $$(k+1)$$-form và luôn th
 
 Trong chín bài giảng trước, chúng ta đã xây dựng nền tảng của hình học vi phân cổ điển: đường cong, mặt cong, độ cong và đường trắc địa (geodesics). Các công cụ được dùng chủ yếu đến từ giải tích vector như hệ tọa độ, đạo hàm riêng và các tensor như dạng cơ bản thứ nhất và thứ hai.
 
-Trong bài giảng này, chúng ta chuyển sang một cách tiếp cận hiện đại và tổng quát hơn: *giải tích ngoài* (exterior calculus) và *dạng vi phân* (differential forms). Dạng vi phân mang lại cách tiếp cận độc lập tọa độ, gọn gàng và giàu tính khái niệm để nghiên cứu phép tích phân, tính định hướng cũng như mối liên hệ giữa hình học cục bộ và toàn cục. Bài giảng này dừng ở mức giới thiệu khái niệm, giúp bạn nắm bức tranh tổng thể làm bàn đạp cho các chủ đề chuyên sâu hơn của hình học vi phân hiện đại.
+Trong bài giảng này, chúng ta chuyển sang một cách tiếp cận hiện đại và tổng quát hơn: *giải tích ngoài* (exterior calculus) và *dạng vi phân* (differential forms). Dạng vi phân mang lại cách tiếp cận độc lập tọa độ, gọn gàng và giàu tính khái niệm để nghiên cứu phép tích phân, tính định hướng cũng như mối liên hệ giữa hình học cục bộ và toàn cục. Bài giảng này dừng ở mức giới thiệu khái niệm, giúp bạn nắm tổng quan làm bàn đạp cho các chủ đề chuyên sâu hơn của hình học vi phân hiện đại.
 
 ## 2. Giải thích Trực quan
 

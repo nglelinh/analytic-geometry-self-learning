@@ -17,11 +17,11 @@ Tại sao Albert Einstein phải nhờ người bạn thân Marcel Grossmann d�
 
 ## Kiến thức cần nhớ: Lý thuyết Tensor trên Đa tạp nghiên cứu gì?
 
-### 1. Bất biến tọa độ — triết lý cốt lõi của hình học hiện đại
+### 1. Bất biến tọa độ — triết lý phần chính của hình học hiện đại
 Một mảng số bất kỳ $$A_{ij}$$ **chưa chắc** là tensor! Khi bạn đổi từ hệ tọa độ $$(x^i)$$ sang $$(y^p)$$, các con số biểu diễn sẽ thay đổi — nhưng chúng phải thay đổi ăn khớp tuyệt đối với ma trận Jacobi $$\frac{\partial y^p}{\partial x^i}$$ và nghịch đảo $$\frac{\partial x^j}{\partial y^q}$$ sao cho đối tượng hình học bên dưới đứng yên tuyệt đối.
 
 ### 2. Hai nửa đối xứng: Vector (Phản biến) và Covector (Hiệp biến)
-Trên mỗi không gian tiếp tuyến $$T_p M$$ luôn song hành **không gian đối ngẫu** $$T_p^* M$$. Vector (chỉ số trên $$v^i$$) là vận tốc hay độ dịch chuyển; covector (chỉ số dưới $$\alpha_i$$) là gradient hay 1-form đo tốc độ thay đổi. Ghép nhiều bản sao của $$T_p M$$ và $$T_p^* M$$ bằng tích tensor $$\otimes$$ cho ta toàn bộ thế giới tensor kiểu $$(r, s)$$ — trong đó metric $$g_{ij}$$ là cầu nối biến vector thành covector và ngược lại!
+Trên mỗi không gian tiếp tuyến $$T_p M$$ luôn song hành **không gian đối ngẫu** $$T_p^* M$$. Vector (chỉ số trên $$v^i$$) là vận tốc hay độ dịch chuyển; covector (chỉ số dưới $$\alpha_i$$) là gradient hay 1-form đo tốc độ thay đổi. Ghép nhiều bản sao của $$T_p M$$ và $$T_p^* M$$ bằng tích tensor $$\otimes$$ cho ta toàn bộ thế giới tensor kiểu $$(r, s)$$ — trong đó metric $$g_{ij}$$ là liên kết biến vector thành covector và ngược lại!
 
 ### 3. Tensor hình học vi phân vs. "Tensor" trong PyTorch / TensorFlow
 Trong học sâu, "tensor" thường chỉ là một mảng số đa chiều (array) tiện tính toán trên GPU. Trong hình học vi phân và vật lý, một **trường tensor** trên đa tạp $$M$$ là một gán mượt tại *mỗi* điểm $$p \in M$$ một ánh xạ đa tuyến tính trên $$T_p M$$ và $$T_p^* M$$ — có hình học, có quy tắc biến đổi và chỉ có thể đạo hàm bằng liên kết (Bài 12).
@@ -45,12 +45,12 @@ Có thể hình dung một tensor như một hộp đen có sẵn các khe đầ
 - Một **tensor độ cong Riemann** có 3 khe đầu vào và trả về 1 vector đầu ra (hoặc có 4 khe đầu vào trả về số thực nếu xét dưới dạng tensor kiểu $$(0, 4)$$).
 
 > [!TIP]
-> **Góc nhìn lập trình: Cấu trúc dữ liệu kèm quy tắc biến đổi**
+> **Cách nhìn lập trình: Cấu trúc dữ liệu kèm quy tắc biến đổi**
 > Có thể xem tensor như một cấu trúc dữ liệu (struct/class) chứa một mảng đa chiều các con số, đi kèm một **quy tắc biến đổi tọa độ**:
 > - Khi đổi hệ tọa độ (chẳng hạn xoay trục), các con số trong mảng thay đổi theo một công thức xác định sao cho bản chất hình học hay vật lý của đối tượng không đổi.
 > - Câu nói quen thuộc trong vật lý — "tensor là đối tượng biến đổi như một tensor" — hàm ý chính sự tuân thủ quy tắc biến đổi này.
 
-Đặc trưng cốt lõi của tensor là tính *đa tuyến tính* (multilinearity): nó tuyến tính theo từng khe đầu vào riêng biệt. Khi nhân vector ở một khe với hằng số $$2$$ (giữ nguyên các khe khác), kết quả đầu ra tăng gấp đôi; nếu nhân đồng thời vector ở $$k$$ khe khác nhau với $$2$$, kết quả sẽ nhân với $$2^k$$.
+Đặc trưng phần chính của tensor là tính *đa tuyến tính* (multilinearity): nó tuyến tính theo từng khe đầu vào riêng biệt. Khi nhân vector ở một khe với hằng số $$2$$ (giữ nguyên các khe khác), kết quả đầu ra tăng gấp đôi; nếu nhân đồng thời vector ở $$k$$ khe khác nhau với $$2$$, kết quả sẽ nhân với $$2^k$$.
 
 ### 2.2. Vector và Covector: Mũi tên và Chồng mặt phẳng song song
 

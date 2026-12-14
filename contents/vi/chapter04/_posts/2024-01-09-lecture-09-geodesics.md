@@ -9,7 +9,7 @@ owner: "Hình học Vi phân"
 
 Nếu bạn từng ngồi trên chuyến bay thẳng từ TP. Hồ Chí Minh hay Tokyo sang Mỹ và mở bản đồ màn hình ghế trước, hẳn bạn đã từng thắc mắc: tại sao máy bay lại bay vòng tít lên gần vùng biển Alaska lạnh giá thay vì kẻ một đường thẳng ngang qua Thái Bình Dương? Hay hãy thử một thí nghiệm tưởng tượng khác: đặt một chiếc ô tô đồ chơi có bánh lái bị khóa cứng đi thẳng lên một quả địa cầu khổng lồ, rồi đẩy nó chạy dọc theo vĩ tuyến $$45^\circ$$ Bắc. Nó có ở lại trên vĩ tuyến đó không? Không hề — nó sẽ lập tức trôi xuống phía xích đạo!
 
-Cả hai hiện tượng ấy đều dẫn về một khái niệm xương sống của hình học nội tại: **đường trắc địa (geodesics)** — những quỹ đạo "thẳng nhất" có thể trong một thế giới cong, nơi người lái không hề xoay vô-lăng sang trái hay phải. Và điều tuyệt đẹp là toàn bộ phương trình xác định đường trắc địa chỉ cần đến metric nội tại $$g_{ij}$$ thông qua các **ký hiệu Christoffel** $$\Gamma^k_{ij}$$.
+Cả hai hiện tượng ấy đều dẫn về một khái niệm chính của hình học nội tại: **đường trắc địa (geodesics)** — những quỹ đạo "thẳng nhất" có thể trong một thế giới cong, nơi người lái không hề xoay vô-lăng sang trái hay phải. Và điều tuyệt đẹp là toàn bộ phương trình xác định đường trắc địa chỉ cần đến metric nội tại $$g_{ij}$$ thông qua các **ký hiệu Christoffel** $$\Gamma^k_{ij}$$.
 
 **Mạch bài học:** Câu đố đường bay & vĩ tuyến $$45^\circ$$ → Kiến thức cần nhớ (Gia tốc trắc địa, Ký hiệu Christoffel, Biến phân năng lượng) → Trực giác vận chuyển song song & viên bi không ma sát → Định nghĩa hình thức & Phương trình trắc địa → Giải thích tính tay ký hiệu Christoffel của mặt cầu và kiểm tra Xích đạo vs. Vĩ tuyến $$45^\circ$$ → Ví dụ mặt phẳng, mặt trụ, mặt cầu & Ứng dụng.
 
@@ -19,7 +19,7 @@ Cả hai hiện tượng ấy đều dẫn về một khái niệm xương sốn
 - **Là gì:** Khi một hạt chạy đều trên bề mặt, vector gia tốc $$\gamma''(s)$$ tách thành hai phần vuông góc: phần hướng vào không gian ngoài $$\kappa_n \mathbf{n}$$ (do bề mặt cong ép hạt phải uốn theo) và phần nằm ngay trong mặt phẳng tiếp tuyến $$\kappa_g \mathbf{n}_g$$ (do hạt tự bẻ lái).
 - **Nghiên cứu gì:** Đường trắc địa được định nghĩa bởi $$\kappa_g = 0$$ — không bẻ lái sang trái hay phải. Điều này tương đương với việc vector tiếp tuyến $$\gamma'(s)$$ được **vận chuyển song song** dọc theo chính quỹ đạo của nó.
 
-### 2. Ký hiệu Christoffel ($$\Gamma^k_{ij}$$) — Chiếc cầu nối metric với đạo hàm
+### 2. Ký hiệu Christoffel ($$\Gamma^k_{ij}$$) — Chiếc liên kết metric với đạo hàm
 - **Là gì:** Bộ hệ số $$\Gamma^k_{ij}$$ được tính hoàn toàn từ $$g_{ij}$$ và các đạo hàm bậc nhất $$\partial g_{ij}/\partial x^l$$, xuất hiện trong phương trình trắc địa $$\ddot{u}^k + \Gamma^k_{ij}\dot{u}^i\dot{u}^j = 0$$.
 - **Nghiên cứu gì:** Đóng vai trò "số hạng hiệu chỉnh" cho lưới tọa độ cong (giống lực ly tâm hay lực Coriolis trong hệ quy chiếu quay). Quan trọng hơn: dù $$\Gamma^k_{ij}$$ không phải là một tensor, chúng định nghĩa phép **đạo hàm hiệp biến (covariant derivative)** — phép lấy đạo hàm đúng đắn trên mọi đa tạp cong.
 
@@ -35,7 +35,7 @@ Cả hai hiện tượng ấy đều dẫn về một khái niệm xương sốn
 
 ## 1. Tổng quan
 
-Trong hình học Euclid, đường thẳng là đường đi ngắn nhất giữa hai điểm. Trên một bề mặt cong, không tồn tại "đường thẳng" theo nghĩa thông thường của không gian phẳng; thay vào đó, ta có **đường trắc địa (geodesics)** — những đường cong giữ vai trò tương tự đường thẳng: chúng là đường "thẳng nhất" theo góc nhìn nội tại của bề mặt và ngắn nhất ở phạm vi cục bộ.
+Trong hình học Euclid, đường thẳng là đường đi ngắn nhất giữa hai điểm. Trên một bề mặt cong, không tồn tại "đường thẳng" theo nghĩa thông thường của không gian phẳng; thay vào đó, ta có **đường trắc địa (geodesics)** — những đường cong giữ vai trò tương tự đường thẳng: chúng là đường "thẳng nhất" theo cách nhìn nội tại của bề mặt và ngắn nhất ở phạm vi cục bộ.
 
 Đường trắc địa xuất hiện trong nhiều lĩnh vực: quỹ đạo ánh sáng trong không-thời gian cong theo thuyết tương đối rộng, đường bay đường dài trên Trái Đất (cung tròn lớn trên mặt cầu), hay quỹ đạo chuyển động không ma sát trên bề mặt ràng buộc.
 
@@ -89,7 +89,7 @@ trong đó $$\mathbf{n}$$ là vector pháp tuyến đơn vị của bề mặt.
 > **"Thẳng nhất" và "Ngắn nhất":**
 > - Định nghĩa theo gia tốc tiếp tuyến bằng không mô tả tính chất **thẳng nhất** (không rẽ trái hay phải trên bề mặt).
 > - Định nghĩa biến phân mô tả tính chất **ngắn nhất cục bộ**.
-> - Với hai điểm đủ gần nhau, hai khái niệm này trùng khớp. Tuy nhiên ở khoảng cách xa, một đường trắc địa không nhất thiết là đường ngắn nhất toàn cục (ví dụ: cung lớn hơn của đường tròn lớn đi vòng quanh mặt cầu nối hai điểm vẫn là đường trắc địa nhưng dài hơn cung nhỏ).
+> - Với hai điểm đủ gần nhau, hai khái niệm này trùng khớp. Tuy nhiên ở khoảng cách xa, một đường trắc địa không nhất thiết là đường ngắn nhất toàn cục (ví dụ: cung lớn hơn của đường tròn lớn đi vòng quanh mặt liên kết hai điểm vẫn là đường trắc địa nhưng dài hơn cung nhỏ).
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa 2 (Cực trị hóa độ dài cục bộ):**
