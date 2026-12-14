@@ -150,7 +150,7 @@ Nhà thám hiểm vừa đo chính xác **độ cong Gauss $$K = 1/R^2$$** của
 Hình học vi phân phát triển trực tiếp từ phép tính vi tích phân thế kỷ 17:
 - **Newton và Leibniz** xây dựng vi tích phân để giải các bài toán về chuyển động và tiếp tuyến.
 - **Euler** (thế kỷ 18) là một trong những người đầu tiên vận dụng vi tích phân để nghiên cứu độ cong của bề mặt.
-- **Monge** (người làm cơ sở cho hình học họa hình) gắn kết lý thuyết hình học với các bài toán kỹ thuật.
+- **Monge** (người mở đường cho hình học họa hình) gắn kết lý thuyết hình học với các bài toán kỹ thuật.
 - **Gauss** trong chuyên khảo *Disquisitiones Generales Circa Superficies Curvas* (1827) đã thiết lập khái niệm **độ cong nội tại**, đặt nền tảng cho hình học vi phân hiện đại.
 
 Đóng góp chính của Gauss là chỉ ra rằng ta không cần nhúng một bề mặt vào không gian bao ngoài mới nghiên cứu được hình học của nó, mà có thể xác định độ cong hoàn toàn từ các phép đo ngay trên bề mặt. Tư tưởng này sau đó được Riemann mở rộng lên nhiều chiều và trở thành nền tảng toán học cho Thuyết Tương đối rộng của Einstein.

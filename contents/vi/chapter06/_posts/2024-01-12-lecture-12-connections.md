@@ -32,7 +32,7 @@ Trên một đa tạp có trang bị metric $$g$$, trong vô số liên kết c�
 
 Trong không gian phẳng $$\mathbb{R}^n$$, việc so sánh hai vector đặt tại hai điểm khác nhau rất đơn giản: ta chỉ cần tịnh tiến song song một vector đến gốc của vector kia rồi so sánh từng thành phần. Vì không gian phẳng, phép tịnh tiến không phụ thuộc vào đường đi, và đạo hàm của một trường vector đơn giản là lấy đạo hàm từng thành phần tọa độ.
 
-Tuy nhiên, trên một đa tạp cong (chẳng hạn mặt cầu), khái niệm "song song" phụ thuộc vào đường đi. Để thực hiện phép tính vi phân trên đa tạp cong, ta cần một quy tắc liên hệ giữa các không gian tiếp tuyến tại những điểm lân cận nhau gọi là *Liên kết* (Connection), cho phép định nghĩa *Đạo hàm hiệp biến* (Covariant Derivative). Bài giảng này trình bày khái niệm đạo hàm hiệp biến, vai trò của các ký hiệu Christoffel dưới cách nhìn hiện đại, và định nghĩa lại đường trắc địa một cách gọn gàng: đường cong có vector vận tốc song song dọc theo chính nó.
+Tuy nhiên, trên một đa tạp cong (chẳng hạn mặt cầu), khái niệm "song song" phụ thuộc vào đường đi. Để thực hiện phép tính vi phân trên đa tạp cong, ta cần một quy tắc liên hệ giữa các không gian tiếp tuyến tại những điểm lân cận nhau gọi là *Liên kết* (Connection), cho phép định nghĩa *Đạo hàm hiệp biến* (Covariant Derivative). Bài giảng này trình bày khái niệm đạo hàm hiệp biến, vai trò của các ký hiệu Christoffel theo cách nhìn hiện đại, và định nghĩa lại đường trắc địa một cách gọn gàng: đường cong có vector vận tốc song song dọc theo chính nó.
 
 ## 2. Giải thích Trực quan
 

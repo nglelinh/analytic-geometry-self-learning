@@ -35,7 +35,7 @@ Chỉ cần biết đúng 3 hàm $$E(u,v), F(u,v), G(u,v)$$, bạn lập tức t
 - **Diện tích miền:** $$A = \iint \sqrt{EG - F^2}\,du\,dv = \iint \sqrt{\det g}\,du\,dv$$.
 
 ### 3. Hình học Nội tại (Intrinsic Geometry) và Phép Đẳng cự
-Mọi đại lượng tính được *chỉ từ $$E, F, G$$* thuộc về **hình học nội tại** — những gì con kiến tự đo được bằng thước dây mà không cần nhìn ra chiều thứ ba. Hai bề mặt có cùng dạng cơ bản thứ nhất (như tờ giấy phẳng và ống trụ cuộn lại) là **đẳng cự cục bộ** và hoàn toàn không phân biệt được dưới cách nhìn nội tại!
+Mọi đại lượng tính được *chỉ từ $$E, F, G$$* thuộc về **hình học nội tại** — những gì con kiến tự đo được bằng thước dây mà không cần nhìn ra chiều thứ ba. Hai bề mặt có cùng dạng cơ bản thứ nhất (như tờ giấy phẳng và ống trụ cuộn lại) là **đẳng cự cục bộ** và hoàn toàn không phân biệt được theo cách nhìn nội tại!
 
 ---
 

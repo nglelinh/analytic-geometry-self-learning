@@ -68,7 +68,7 @@ Chính dấu trừ này tạo ra ba loại khoảng cách khác nhau giữa các
 
 ### 2.3. Hấp dẫn là Hình học
 
-Cơ học Newton mô tả Trái Đất hút quả táo bằng một lực tác dụng từ xa. Thuyết tương đối rộng nhìn nhận khác: khối lượng Trái Đất làm cong không-thời gian xung quanh, còn quả táo rơi tự do đơn giản chuyển động dọc theo đường trắc địa trong không-thời gian cong đó. Từ cách nhìn hình học, hấp dẫn không phải lực tác dụng theo nghĩa Newton mà là biểu hiện độ cong của đa tạp Lorentz.
+Cơ học Newton mô tả Trái Đất hút quả táo bằng một lực tác dụng từ xa. Thuyết tương đối rộng nhìn nhận khác: khối lượng Trái Đất làm cong không-thời gian xung quanh, còn quả táo rơi tự do đơn giản chuyển động dọc theo đường trắc địa trong không-thời gian cong đó. Theo cách nhìn hình học, hấp dẫn không phải lực tác dụng theo nghĩa Newton mà là biểu hiện độ cong của đa tạp Lorentz.
 
 > [!NOTE]
 > **Phép tương tự quả bóng bowling trên tấm bạt:**
