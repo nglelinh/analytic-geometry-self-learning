@@ -12,7 +12,7 @@ Một đồ thị mạng xã hội hay một phân tử hóa học không có t�
 
 Làm sao một ý tưởng ra đời từ đo đạc bề mặt Trái Đất năm 1827 của Gauss và dòng chảy Ricci của Hamilton–Perelman lại có thể chẩn đoán đúng điểm nghẽn thông tin trong trí tuệ nhân tạo hiện đại? Bài đọc thêm này sẽ giải mã điều đó qua **độ cong Ollivier–Ricci** và các thuật toán **dòng chảy Ricci rời rạc** (SDRF, BORF).
 
-**Mạch bài học:** Tinh thần nội tại của Gauss trên không gian rời rạc → Kiến thức cần nhớ (Độ cong Ollivier–Ricci, Over-smoothing vs. Over-squashing, Dòng chảy Ricci rời rạc) → Trực giác hội tụ/phân kỳ đường trắc địa trên đồ thị → Định nghĩa hình thức $$\kappa(i, j)$$ & phương trình Ricci flow → Giải thích tự tính tay độ cong Ollivier–Ricci trên tam giác $$K_3$$ ($$\kappa = +1/2$$) và cạnh liên kết hai sao bậc 3 ($$\kappa = -2/3$$) → Tài liệu nền tảng & ứng dụng.
+**Mạch bài học:** Tinh thần nội tại của Gauss trên không gian rời rạc → Kiến thức cần nhớ (Độ cong Ollivier–Ricci, Over-smoothing vs. Over-squashing, Dòng chảy Ricci rời rạc) → Trực giác hội tụ/phân kỳ đường trắc địa trên đồ thị → Định nghĩa hình thức $$\kappa(i, j)$$ & phương trình Ricci flow → Giải thích tự tính tay độ cong Ollivier–Ricci trên tam giác $$K_3$$ ($$\kappa = +1/2$$) và cạnh cầu nối hai sao bậc 3 ($$\kappa = -2/3$$) → Tài liệu nền tảng & ứng dụng.
 
 ## Kiến thức cần nhớ: Hình học nội tại bước vào học sâu đồ thị như thế nào?
 
@@ -97,7 +97,7 @@ Xét đồ thị cây gồm cạnh cầu $$(A, B)$$, trong đó $$A$$ nối thê
 | Cấu trúc cạnh $$(A, B)$$ | Khoảng cách $$W_1(\mu_A, \mu_B)$$ | Độ cong $$\kappa(A, B)$$ | Hành vi truyền tin trong GNN |
 | :--- | :--- | :--- | :--- |
 | Tam giác $$K_3$$ (chung láng giềng) | $$\frac{1}{2}$$ | $$+\frac{1}{2} > 0$$ | Hòa trộn nhanh — nguy cơ **over-smoothing** |
-| Cạnh liên kết hai cây bậc 3 | $$\frac{5}{3}$$ | $$-\frac{2}{3} < 0$$ | Cổ chai hẹp — nguy cơ **over-squashing** |
+| Cạnh cầu nối hai cây bậc 3 | $$\frac{5}{3}$$ | $$-\frac{2}{3} < 0$$ | Cổ chai hẹp — nguy cơ **over-squashing** |
 
 Chỉ cần thêm một cạnh tắt nối $$a_2$$ với $$b_2$$ (đúng thao tác của SDRF/BORF!), quãng đường $$d(a_2, b_2)$$ tụt từ $$3$$ xuống $$1$$, đẩy $$\kappa(A, B)$$ tăng vọt và giải phóng ngay nút thắt thông tin.
 

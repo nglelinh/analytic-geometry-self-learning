@@ -89,7 +89,7 @@ trong đó $$\mathbf{n}$$ là vector pháp tuyến đơn vị của bề mặt.
 > **"Thẳng nhất" và "Ngắn nhất":**
 > - Định nghĩa theo gia tốc tiếp tuyến bằng không mô tả tính chất **thẳng nhất** (không rẽ trái hay phải trên bề mặt).
 > - Định nghĩa biến phân mô tả tính chất **ngắn nhất cục bộ**.
-> - Với hai điểm đủ gần nhau, hai khái niệm này trùng khớp. Tuy nhiên ở khoảng cách xa, một đường trắc địa không nhất thiết là đường ngắn nhất toàn cục (ví dụ: cung lớn hơn của đường tròn lớn đi vòng quanh mặt liên kết hai điểm vẫn là đường trắc địa nhưng dài hơn cung nhỏ).
+> - Với hai điểm đủ gần nhau, hai khái niệm này trùng khớp. Tuy nhiên ở khoảng cách xa, một đường trắc địa không nhất thiết là đường ngắn nhất toàn cục (ví dụ: cung lớn hơn của đường tròn lớn đi vòng quanh mặt cầu nối hai điểm vẫn là đường trắc địa nhưng dài hơn cung nhỏ).
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa 2 (Cực trị hóa độ dài cục bộ):**
