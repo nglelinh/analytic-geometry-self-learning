@@ -95,7 +95,7 @@ Adam thông thường cộng trung bình động mô-men $$m_t = \beta_1 m_{t-1}
 Cuốn sách của Nicolas Boumal hệ thống hóa điều kiện hội tụ của Gradient Descent, Trust-Region và Newton bậc hai trên đa tạp chỉ bằng bốn nguyên liệu: điểm $$x$$, không gian tiếp tuyến $$T_x M$$, metric $$g_x$$ và retraction $$R_x$$. Nhờ kiến trúc mô-đun đó, **Geoopt** cho phép lập trình viên PyTorch khai báo tham số trên `PoincareBall`, `Sphere`, hay `SymmetricPositiveDefinite` và huấn luyện mượt như tensor thường!
 
 #### Bước 3: Độ cong Ollivier–Ricci chẩn đoán hai căn bệnh của GNN (Nguyen et al., ICML 2023)
-Trên một cụm dày đặc (clique), láng giềng của hai đỉnh kề nhau trùng lặp gần hết $$\implies$$ độ cong Ollivier–Ricci **dương lớn** $$\implies$$ truyền tin nhiều lớp khiến mọi nút giống hệt nhau (**over-smoothing**). Ngược lại, trên một cạnh "liên kết" mảnh giữa hai cộng đồng tách biệt, hai đám mây láng giềng cách xa nhau $$\implies$$ độ cong **âm lớn** $$\implies$$ thông tin từ hàng triệu nút phải chui qua đúng 1 cạnh (**over-squashing**)!
+Trên một cụm dày đặc (clique), láng giềng của hai đỉnh kề nhau trùng lặp gần hết $$\implies$$ độ cong Ollivier–Ricci **dương lớn** $$\implies$$ truyền tin nhiều lớp khiến mọi nút giống hệt nhau (**over-smoothing**). Ngược lại, trên một cạnh "cầu" mảnh giữa hai cộng đồng tách biệt, hai đám mây láng giềng cách xa nhau $$\implies$$ độ cong **âm lớn** $$\implies$$ thông tin từ hàng triệu nút phải chui qua đúng 1 cạnh (**over-squashing**)!
 
 Tóm tắt liên kết hình học Riemann – học sâu hiện đại:
 

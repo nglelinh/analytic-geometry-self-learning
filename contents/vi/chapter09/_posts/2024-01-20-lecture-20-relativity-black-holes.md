@@ -9,7 +9,7 @@ owner: "Hình học Vi phân"
 
 ## 1. Thí nghiệm tư duy của Einstein
 
-Năm 1907, khi làm việc tại văn phòng sáng chế ở Bern (Thụy Sĩ), Albert Einstein nảy ra một nhận xét quan trọng: *"Nếu một người rơi tự do từ trên mái nhà xuống, anh ta sẽ không cảm thấy trọng lượng của chính mình."* Sau này, ông gọi đó là "ý tưởng hạnh phúc nhất đời tôi", vì nó làm cơ sở cho nguyên lý tương đương và mở đường để giải thích bản chất hình học của trường hấp dẫn.
+Năm 1907, khi làm việc tại văn phòng sáng chế ở Bern (Thụy Sĩ), Albert Einstein nảy ra một nhận xét quan trọng: *"Nếu một người rơi tự do từ trên mái nhà xuống, anh ta sẽ không cảm thấy trọng lượng của chính mình."* Sau này, ông gọi đó là "ý tưởng hạnh phúc nhất đời tôi", vì nó mở đường cho nguyên lý tương đương và mở đường để giải thích bản chất hình học của trường hấp dẫn.
 
 Trong bài giảng này, chúng ta đi từ thí nghiệm tư duy đó đến các hiện tượng như lỗ đen và sự giãn nở thời gian do hấp dẫn, theo cách nhìn trực quan của hình học vi phân.
 

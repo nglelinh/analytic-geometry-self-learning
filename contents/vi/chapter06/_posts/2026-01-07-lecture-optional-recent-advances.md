@@ -36,7 +36,7 @@ Khi hai nguyên tử tương tác, ta cần kết hợp đặc trưng bậc $$l_
 
 Tensor là đối tượng bất biến về bản chất dưới phép đổi tọa độ; liên kết affine là quy tắc so sánh hai vector đặt tại hai điểm khác nhau; đạo hàm hiệp biến và vận chuyển song song là các hệ quả trực tiếp. Bài tùy chọn này không trình bày lại $$\nabla_XY$$, mà chỉ ra rằng trong học sâu hình học, *gauge* chính là cách gọi khác của bài toán liên kết: tại mỗi điểm (hay mỗi đỉnh, mỗi mặt của lưới) có một không gian đặc trưng riêng, và ta cần một quy tắc vận chuyển đặc trưng đó sang điểm lân cận trước khi tổng hợp chúng lại.
 
-Cohen và cộng sự (2019) làm cơ sở cho mạng tích chập đẳng biến gauge trên bề mặt. Trong giai đoạn 2022–2024, *Equiformer* và *EquiformerV2* (Liao & Smidt; Liao, Smidt và cộng sự) đưa các biểu diễn bất khả quy của $$SE(3)/E(3)$$ — tức các tensor kiểu hài cầu — vào kiến trúc transformer, sử dụng tích tensor và cơ chế chú ý (attention) đẳng biến. Trong các mạng này, vận chuyển song song không còn chỉ là minh họa hình học trên mặt cầu mà được hiện thực hóa trực tiếp qua phép nhân Clebsch–Gordan ở từng lớp mạng.
+Cohen và cộng sự (2019) mở đường cho mạng tích chập đẳng biến gauge trên bề mặt. Trong giai đoạn 2022–2024, *Equiformer* và *EquiformerV2* (Liao & Smidt; Liao, Smidt và cộng sự) đưa các biểu diễn bất khả quy của $$SE(3)/E(3)$$ — tức các tensor kiểu hài cầu — vào kiến trúc transformer, sử dụng tích tensor và cơ chế chú ý (attention) đẳng biến. Trong các mạng này, vận chuyển song song không còn chỉ là minh họa hình học trên mặt cầu mà được hiện thực hóa trực tiếp qua phép nhân Clebsch–Gordan ở từng lớp mạng.
 
 ## Giải thích trực quan
 

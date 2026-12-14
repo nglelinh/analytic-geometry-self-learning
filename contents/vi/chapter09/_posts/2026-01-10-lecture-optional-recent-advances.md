@@ -144,4 +144,4 @@ Chẳng hạn, khi mô phỏng một cánh tay robot cầm một miếng pizza s
 
 ---
 
-Toàn bộ nền tảng lý thuyết của khóa học vẫn giữ nguyên giá trị chính. Các bài tùy chọn đóng vai trò chuyển sang các hướng nghiên cứu hiện đại dành cho người học sau khi đã đi trọn vẹn qua đường cong, mặt cong và đa tạp.
+Toàn bộ nền tảng lý thuyết của khóa học vẫn giữ nguyên giá trị chính. Các bài tùy chọn đóng vai trò bước chuyển sang các hướng nghiên cứu hiện đại dành cho người học sau khi đã đi trọn vẹn qua đường cong, mặt cong và đa tạp.
