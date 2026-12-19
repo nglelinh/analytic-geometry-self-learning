@@ -63,10 +63,10 @@ Khóa học gồm **10 chương (37 bài giảng tiếng Việt và 10 bài chuy
 - **Hình học thông tin (*Information Geometry*):** Xem mỗi họ phân phối xác suất tham số $$p(x \mid \theta)$$ như một đa tạp Riemann trang bị **metric thông tin Fisher–Rao** (sinh từ phân kỳ Kullback–Leibler), từ đó khai sinh thuật toán *Natural Gradient Descent* bất biến với cách chọn tham số hóa của mạng nơ-ron.
 
 ### Liên thông trực tiếp trong hệ sinh thái khóa học
-- **[Giải tích 1 và 2](https://nglelinh.github.io/calculus-self-learning/) & [Đại số tuyến tính](https://nglelinh.github.io/linear-algebra-self-learning/):** Toàn bộ Chương 14–15 của Giải tích 2 (tích phân mặt, thông lượng, công thức Stokes) tìm thấy ngôi nhà tự nhiên nhất trong ngôn ngữ dạng vi phân của Chương 05 khóa học này, còn hai dạng cơ bản ở Chương 03 chính là dạng song tuyến tính đối xứng và bài toán trị riêng.
-- **[Tô-pô học](https://nglelinh.github.io/topology-self-learning/):** Cung cấp định nghĩa nền tảng về không gian Hausdorff, tính compact, phân loại mặt đóng hai chiều, đặc trưng Euler $$\chi(M)$$ và bó sợi (*fiber bundles*).
-- **[Phương trình vi phân](https://nglelinh.github.io/differential-equation-self-learning/):** Phương trình đường trắc địa là hệ ODE phi tuyến cấp hai, trong khi mặt cực tiểu ($$H = 0$$), phương trình truyền nhiệt trên đa tạp và dòng Ricci là những bài toán PDE hình học trung tâm.
-- **[Tối ưu hóa](https://nglelinh.github.io/optimization-for-data-science-self-learning/) & [Robotics](https://nglelinh.github.io/robotics-self-learning/):** Ứng dụng trực tiếp đạo hàm trắc địa và ánh xạ mũ $$\exp / \log$$ để tối ưu hóa dưới ràng buộc ma trận trực giao và điều khiển tư thế cánh tay/xe tự hành trên nhóm Lie $$SO(3), SE(3)$$.
+- **[Giải tích 1 và 2](https://calculus-self-learning.pages.dev/) & [Đại số tuyến tính](https://linear-algebra-self-learning.pages.dev/):** Toàn bộ Chương 14–15 của Giải tích 2 (tích phân mặt, thông lượng, công thức Stokes) tìm thấy ngôi nhà tự nhiên nhất trong ngôn ngữ dạng vi phân của Chương 05 khóa học này, còn hai dạng cơ bản ở Chương 03 chính là dạng song tuyến tính đối xứng và bài toán trị riêng.
+- **[Tô-pô học](https://topology-self-learning.pages.dev/):** Cung cấp định nghĩa nền tảng về không gian Hausdorff, tính compact, phân loại mặt đóng hai chiều, đặc trưng Euler $$\chi(M)$$ và bó sợi (*fiber bundles*).
+- **[Phương trình vi phân](https://differential-equation-self-learning.pages.dev/):** Phương trình đường trắc địa là hệ ODE phi tuyến cấp hai, trong khi mặt cực tiểu ($$H = 0$$), phương trình truyền nhiệt trên đa tạp và dòng Ricci là những bài toán PDE hình học trung tâm.
+- **[Tối ưu hóa](https://optimization-for-data-science-self-learning.pages.dev/) & [Robotics](https://robotics-self-learning.pages.dev/):** Ứng dụng trực tiếp đạo hàm trắc địa và ánh xạ mũ $$\exp / \log$$ để tối ưu hóa dưới ràng buộc ma trận trực giao và điều khiển tư thế cánh tay/xe tự hành trên nhóm Lie $$SO(3), SE(3)$$.
 
 ---
 
