@@ -205,7 +205,7 @@ GPS là một ứng dụng thực tiễn quen thuộc của hình học Lorentz.
 Năm 2015, sóng hấp dẫn — những gợn sóng trong cấu trúc không-thời gian phát ra từ vụ sáp nhập hai lỗ đen — được phát hiện trực tiếp lần đầu tiên. Về mặt hình học, đây là các nhiễu loạn lan truyền của chính tensor metric $$g_{\mu\nu}$$ với tốc độ ánh sáng.
 
 ### Vũ trụ học
-Mô hình Big Bang dựa trên nghiệm FLRW (Friedmann–Lemaître–Robertson–Walker) của phương trình Einstein, mô tả một vũ trụ đồng nhất và đẳng hướng đang giãn nở. Hình học vi phân cho phép tính toán lịch sử giãn nở, tuổi và các kịch bản tiến hóa của vũ trụ.
+Mô hình Big Bang dựa trên nghiệm FLRW (Friedmann–Lemaître–Robertson–Walker) của phương trình Einstein, mô tả một vũ trụ đồng nhất và đẳng hướng đang giãn nở. Hình học vi phân cho phép tính toán lịch sử giãn nở, tuổi và các trường hợp tiến hóa của vũ trụ.
 
 ## Video tham khảo
 
