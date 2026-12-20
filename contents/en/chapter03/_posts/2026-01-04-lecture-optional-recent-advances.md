@@ -150,7 +150,6 @@ $$
 ![A saddle point — negative Gaussian curvature.](https://upload.wikimedia.org/wikipedia/commons/4/40/Saddle_point.png)
 *Figure 2. At a saddle the principal curvatures have opposite signs, so $$K<0$$. Learned maps must distinguish this from a spherical cap with $$K>0$$. Wikimedia Commons.*
 
-[Image placeholder: “Two meshes with different triangulations; Jacobian arrows on each triangle; a Poisson map carrying one mesh onto the other”]
 
 ## 🧠 Fundamental papers and references
 

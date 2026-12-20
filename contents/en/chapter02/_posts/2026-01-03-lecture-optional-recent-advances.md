@@ -144,7 +144,6 @@ $$
 ![A saddle — the hyperbolic paraboloid.](https://upload.wikimedia.org/wikipedia/commons/4/40/Saddle_point.png)
 *Figure 2. A saddle: the normal changes in two opposite senses. Surface-learning methods must recover this, not only smooth spheres. Wikimedia Commons.*
 
-[Image placeholder: “A cross-section of an SDF: the zero contour, gradient arrows as normals, and a few Gaussians pulled onto the surface”]
 
 ## 🧠 Fundamental papers and references
 

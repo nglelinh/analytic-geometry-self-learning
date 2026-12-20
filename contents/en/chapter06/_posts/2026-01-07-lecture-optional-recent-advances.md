@@ -71,7 +71,6 @@ that commutes with $$\rho$$: rotate every input and the output rotates by the sa
 ![A tangent vector field on a torus — a connection is needed to differentiate it.](https://upload.wikimedia.org/wikipedia/commons/7/75/Torus_vectors_radial.png)
 *Figure 2. A continuous tangent vector field on a torus. To ask how the field “changes” as one walks around the hole, one needs $$\nabla$$, not a subtraction of coordinates. Author: RokerHRO, Wikimedia Commons.*
 
-[Image placeholder: “Two mesh vertices, two frames; an arrow transporting an l=1 feature from q back to p before addition”]
 
 ## 🧠 Fundamental papers and references
 

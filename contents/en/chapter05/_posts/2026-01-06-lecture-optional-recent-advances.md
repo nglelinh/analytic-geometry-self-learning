@@ -79,7 +79,6 @@ Degree 0 is scalars, degree 1 is vectors, degree 2 holds the 2-forms. The Cliffo
 ![Carrying a vector around a loop — forms remembering orientation.](https://upload.wikimedia.org/wikipedia/commons/7/7d/Parallel_Transport.svg)
 *Figure 2. A closed loop on the sphere: the orientation of the boundary and the area inside, the pair that Stokes connects. Fred the Oyster / Wikimedia Commons.*
 
-[Image placeholder: “A 3D multivector: a scalar dot, an arrow, an oriented parallelogram; an SO(3) rotation acting differently on each grade”]
 
 ## 🧠 Fundamental papers and references
 

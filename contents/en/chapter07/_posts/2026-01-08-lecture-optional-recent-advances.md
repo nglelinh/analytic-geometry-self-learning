@@ -86,7 +86,6 @@ The arithmetic lives in Geoopt; the geometry lives in this chapter.
 ![Transporting moments: parallelise before adding.](https://upload.wikimedia.org/wikipedia/commons/7/7d/Parallel_Transport.svg)
 *Figure 2. Adam on a manifold must bring moving averages from $$T_{x_{t-1}}M$$ into $$T_{x_t}M$$. That is parallel transport, even if the implementation is often a cheap projection. Wikimedia Commons.*
 
-[Image placeholder: “A sphere in R^3; a raw Euclidean step flying off the surface; a retraction step landing back on the surface”]
 
 ## 🧠 Fundamental papers and references
 

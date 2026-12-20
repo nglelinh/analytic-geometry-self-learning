@@ -77,7 +77,6 @@ and a “velocity” $$(\omega,v)\in\mathfrak{se}(3)$$ both spins and slides. Ro
 ![Geodesics on the sphere — orbits of many mechanical systems on $$SO(3)$$.](https://upload.wikimedia.org/wikipedia/commons/0/0a/Sphere_geodesic.svg)
 *Figure 2. $$S^3$$ double-covers $$SO(3)$$; geodesics on a sphere are the friendliest picture of “steady rotation”. Wikimedia Commons.*
 
-[Image placeholder: “The SE(3) frame of a robot end-effector: origin p, the three axes of R, and a screw exp(tξ)”]
 
 ## 🧠 Fundamental papers and references
 

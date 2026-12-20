@@ -145,7 +145,6 @@ $$
 ![A sliding tangent — the planar cousin of an instantaneous frame.](https://upload.wikimedia.org/wikipedia/commons/7/7a/Graph_of_sliding_derivative_line.gif)
 *Figure 2. A tangent sliding along a graph: the planar version of an instantaneous frame. Wikimedia Commons; already used in the course’s opening lecture.*
 
-[Image placeholder: “A 7-DoF robot arm with a curvature-bounded end-effector path and a Frenet frame at the tool tip”]
 
 ## 🧠 Fundamental papers and references
 

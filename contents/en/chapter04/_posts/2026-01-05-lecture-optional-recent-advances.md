@@ -147,7 +147,6 @@ $$
 ![Parallel transport on the sphere — intrinsic curvature.](https://upload.wikimedia.org/wikipedia/commons/7/7d/Parallel_Transport.svg)
 *Figure 2. Carry a vector around the loop ANB on the sphere; on return it has rotated by an angle proportional to area and curvature. Author: Fred the Oyster, Wikimedia Commons.*
 
-[Image placeholder: “A graph with a narrow bridge; the bridge edge has negative κ; SDRF adds a cross-edge to ease over-squashing”]
 
 ## 🧠 Fundamental papers and references
 

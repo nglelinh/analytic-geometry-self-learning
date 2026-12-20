@@ -170,7 +170,6 @@ $$
 ![Stereographic projection: a chart from the sphere onto the plane.](https://upload.wikimedia.org/wikipedia/commons/8/88/Stereographic_projection_in_3D.svg)
 *Figure 2. A circle covered by overlapping coordinate domains — the chart/atlas idea from the topology lesson. Wikimedia Commons, open licence. If the image fails to load, imagine two open arcs covering the circle and overlapping at the ends.*
 
-[Image placeholder: “Diagram of a Latent Metric Model: latent variables → random fields → high-dimensional points concentrated near a manifold”]
 
 ## 🧠 Fundamental papers and references
 
